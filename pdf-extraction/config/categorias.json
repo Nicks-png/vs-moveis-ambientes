@@ -1,0 +1,38 @@
+{
+  "_nota": "Páginas em pdf_pages são 1-indexed no arquivo PDF (capa+índice ocupam as 2 primeiras páginas, então pdf_page = página_impressa_no_catálogo + 2). Validado contra páginas 3 (Guarda-Roupa), 116 (Base Box) e 231 (Painel Home) do PDF real.",
+  "ambientes": [
+    { "slug": "dormitorio", "nome": "Dormitório", "ordem": 1 },
+    { "slug": "cozinha", "nome": "Cozinha", "ordem": 2 },
+    { "slug": "sala", "nome": "Sala", "ordem": 3 },
+    { "slug": "escritorio", "nome": "Escritório & Multiuso", "ordem": 4 },
+    { "slug": "infantil", "nome": "Infantil", "ordem": 5 },
+    { "slug": "kits", "nome": "Kits", "ordem": 6 },
+    { "slug": "utilidades", "nome": "Utilidades", "ordem": 7 }
+  ],
+  "categorias": [
+    { "slug": "guarda-roupas", "nome": "Guarda-Roupas", "ambiente": "dormitorio", "pdf_pages": [[3, 54]], "layout_family": null },
+    { "slug": "camas", "nome": "Camas", "ambiente": "dormitorio", "pdf_pages": [[55, 57]], "layout_family": null },
+    { "slug": "cabeceiras", "nome": "Cabeceiras", "ambiente": "dormitorio", "pdf_pages": [[58, 63]], "layout_family": null },
+    { "slug": "comodas", "nome": "Cômodas", "ambiente": "dormitorio", "pdf_pages": [[64, 76]], "layout_family": null },
+    { "slug": "mesa-cabeceira", "nome": "Mesa de Cabeceira", "ambiente": "dormitorio", "pdf_pages": [[77, 78]], "layout_family": null },
+    { "slug": "beliches-treliches", "nome": "Beliches e Treliches", "ambiente": "dormitorio", "pdf_pages": [[79, 86]], "layout_family": null },
+    { "slug": "bicamas", "nome": "Bicamas", "ambiente": "dormitorio", "pdf_pages": [[87, 87]], "layout_family": null },
+    { "slug": "infantil", "nome": "Infantil", "ambiente": "infantil", "pdf_pages": [[88, 91]], "layout_family": null },
+    { "slug": "colchoes", "nome": "Colchões", "ambiente": "dormitorio", "pdf_pages": [[92, 113]], "layout_family": null },
+    { "slug": "bases-conjugados", "nome": "Bases e Conjugados", "ambiente": "dormitorio", "pdf_pages": [[114, 116]], "layout_family": "table_reference" },
+    { "slug": "cozinhas", "nome": "Cozinhas", "ambiente": "cozinha", "pdf_pages": [[117, 130]], "layout_family": null },
+    { "slug": "kits", "nome": "Kits", "ambiente": "kits", "pdf_pages": [[131, 151]], "layout_family": null },
+    { "slug": "balcoes-pias", "nome": "Balcões e Pias", "ambiente": "cozinha", "pdf_pages": [[152, 157], [161, 162]], "layout_family": null },
+    { "slug": "fruteiras", "nome": "Fruteiras", "ambiente": "cozinha", "pdf_pages": [[158, 160]], "layout_family": null },
+    { "slug": "mesas", "nome": "Mesas", "ambiente": "sala", "pdf_pages": [[163, 192]], "layout_family": null },
+    { "slug": "aparadores-buffets", "nome": "Aparadores e Buffets", "ambiente": "sala", "pdf_pages": [[193, 202]], "layout_family": null },
+    { "slug": "cristaleiras", "nome": "Cristaleiras", "ambiente": "sala", "pdf_pages": [[203, 205]], "layout_family": null },
+    { "slug": "homes-racks-paineis", "nome": "Homes, Racks e Painéis", "ambiente": "sala", "pdf_pages": [[206, 231]], "layout_family": "multi_grid" },
+    { "slug": "sofas", "nome": "Sofás", "ambiente": "sala", "pdf_pages": [[232, 249]], "layout_family": null },
+    { "slug": "sofas-camas-poltronas", "nome": "Sofás-Camas e Poltronas", "ambiente": "sala", "pdf_pages": [[250, 256]], "layout_family": null },
+    { "slug": "escrivaninhas-penteadeiras", "nome": "Escrivaninhas e Penteadeiras", "ambiente": "escritorio", "pdf_pages": [[257, 259]], "layout_family": null },
+    { "slug": "livreiros-multiusos", "nome": "Livreiros e Multiusos", "ambiente": "escritorio", "pdf_pages": [[260, 271]], "layout_family": null },
+    { "slug": "mesas-computador", "nome": "Mesas de Computador", "ambiente": "escritorio", "pdf_pages": [[272, 274]], "layout_family": null },
+    { "slug": "utilidades", "nome": "Utilidades", "ambiente": "utilidades", "pdf_pages": [[275, 280]], "layout_family": null }
+  ]
+}
