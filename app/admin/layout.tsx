@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AdminLogout } from "@/components/admin/AdminLogout";
+import { Logo } from "@/components/layout/Logo";
 
 const NAV = [
   { href: "/admin/produtos", label: "Produtos" },
@@ -11,7 +12,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   return (
     <div className="flex min-h-screen">
       <aside className="w-56 shrink-0 border-r bg-muted/20 p-4">
-        <p className="mb-6 px-2 font-semibold">VS Móveis — Admin</p>
+        <div className="mb-6 px-2">
+          <Logo variant="compact" />
+          <p className="mt-1 text-xs text-muted-foreground">Admin</p>
+        </div>
         <nav className="space-y-1">
           {NAV.map((item) => (
             <Link

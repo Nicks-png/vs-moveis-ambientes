@@ -6,8 +6,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-manrope);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
@@ -24,54 +23,82 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 }
 
+/*
+  Identidade "clean/showroom" da VS Móveis & Ambientes:
+  fundo off-white + tinta quase-preta aquecida (combina com a fotografia de
+  madeira do catálogo em vez de competir com ela), um único acento saturado
+  (verde-pinho) usado com moderação em CTA/links/foco. Ver components/layout/Logo.tsx
+  pro monograma.
+*/
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --radius: 0.75rem;
+
+  --background: #faf8f4;
+  --foreground: #1b1a17;
+
+  --card: #ffffff;
+  --card-foreground: #1b1a17;
+  --popover: #ffffff;
+  --popover-foreground: #1b1a17;
+
+  --primary: #24463a;
+  --primary-foreground: #faf8f4;
+
+  --secondary: #efebe3;
+  --secondary-foreground: #1b1a17;
+
+  --muted: #f1eee8;
+  --muted-foreground: #6b655c;
+
+  --accent: #efebe3;
+  --accent-foreground: #1b1a17;
+
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+
+  --border: #e4dfd5;
+  --input: #e4dfd5;
+  --ring: #24463a;
+
+  /* Acento decorativo (blobs, badges) — puxado da madeira nas fotos de catálogo.
+     Nunca usar em CTA/link, isso continua sendo papel do --primary. */
+  --accent-warm: #b8794f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
+    --background: #17140f;
+    --foreground: #f5f2ec;
+
+    --card: #211d17;
+    --card-foreground: #f5f2ec;
+    --popover: #211d17;
+    --popover-foreground: #f5f2ec;
+
+    --primary: #4a8b70;
+    --primary-foreground: #0e1310;
+
+    --secondary: #2b261e;
+    --secondary-foreground: #f5f2ec;
+
+    --muted: #2b261e;
+    --muted-foreground: #b6afa2;
+
+    --accent: #2b261e;
+    --accent-foreground: #f5f2ec;
+
     --destructive: oklch(0.704 0.191 22.216);
+
     --border: oklch(1 0 0 / 10%);
     --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
+    --ring: #4a8b70;
+
+    --accent-warm: #c98f61;
   }
 }
 
@@ -82,4 +109,19 @@
   body {
     @apply bg-background text-foreground;
   }
+  h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Mancha decorativa borrada — dá textura a blocos de cor sólida (hero, faixa de
+   fechamento) sem depender de mais uma foto de catálogo. */
+.blob-accent {
+  position: absolute;
+  border-radius: 9999px;
+  background: var(--accent-warm);
+  filter: blur(60px);
+  opacity: 0.35;
+  pointer-events: none;
 }

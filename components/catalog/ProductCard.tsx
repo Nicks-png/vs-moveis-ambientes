@@ -8,15 +8,15 @@ export function ProductCard({ produto }: { produto: Produto }) {
   const imagem = produto.imagens?.[0];
 
   return (
-    <Link href={`/produtos/${produto.slug}`}>
-      <Card className="h-full overflow-hidden py-0 transition-shadow hover:shadow-md">
-        <div className="relative aspect-[4/3] w-full bg-muted">
+    <Link href={`/produtos/${produto.slug}`} className="group">
+      <Card className="h-full overflow-hidden py-0 transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-lg">
+        <div className="relative aspect-[4/5] w-full overflow-hidden bg-muted">
           {imagem ? (
             <Image
               src={imagem}
               alt={produto.nome}
               fill
-              className="object-cover"
+              className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
               sizes="(max-width: 768px) 100vw, 25vw"
             />
           ) : (
@@ -31,7 +31,9 @@ export function ProductCard({ produto }: { produto: Produto }) {
               {produto.categoria.nome}
             </Badge>
           )}
-          <h3 className="font-medium leading-snug">{produto.nome}</h3>
+          <h3 className="font-medium leading-snug transition-colors group-hover:text-primary">
+            {produto.nome}
+          </h3>
         </CardContent>
       </Card>
     </Link>

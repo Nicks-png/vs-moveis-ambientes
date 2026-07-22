@@ -1,11 +1,12 @@
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
+import { Logo } from "@/components/layout/Logo";
 
 export function Footer() {
   return (
     <footer className="border-t bg-muted/30">
       <div className="mx-auto max-w-6xl px-4 py-10 text-sm text-muted-foreground">
-        <p className="font-medium text-foreground">VS Móveis &amp; Ambientes</p>
-        <p className="mt-1">Móveis para todos os ambientes da sua casa, direto de fábrica.</p>
+        <Logo />
+        <p className="mt-3">Móveis para todos os ambientes da sua casa, direto de fábrica.</p>
         <p className="mt-4">
           <a
             href={`https://wa.me/${WHATSAPP_NUMBER}`}
