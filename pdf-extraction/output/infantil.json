@@ -1,0 +1,163 @@
+[
+  {
+    "source_pdf_page": 88,
+    "categoria_slug": "infantil",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "CONJUNTO MAGIA",
+    "diferenciais": [
+      "Berço: A: 0,99m; L: 1,32m; P: 0,76m",
+      "Dobradiça de pressão",
+      "Tinta atóxica",
+      "Guarda roupa: A: 1,98m; L: 0,66; P: 0,44m",
+      "Cabideiro em alumínio",
+      "Para colchão 0,70m x 1,30m",
+      "Cômoda: A: 0,84m; L: 1,03m; P: 0,44m",
+      "Corrediças telescópicas",
+      "Pés em madeira",
+      "Berço 100% MDF",
+      "Puxadores exclusivos"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Berço - Branco",
+        "codigo": "64191",
+        "imagem": null
+      },
+      {
+        "nome": "Roupeiro - Branco",
+        "codigo": "64188",
+        "imagem": null
+      },
+      {
+        "nome": "Cômoda - Branco",
+        "codigo": "64190",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/infantil/p88_0_xref1804.png",
+      "images/infantil/p88_1_xref1798.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 89,
+    "categoria_slug": "infantil",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "QUARTO INFANTIL",
+    "nome": "Ariel",
+    "diferenciais": [
+      "Altura",
+      "Largura",
+      "Profundidade",
+      "Berço: 0,97m",
+      "Berço: 0,77m",
+      "Berço: 1,33m",
+      "Berço mini cama: 0,64m",
+      "Berço mini cama: 0,76m",
+      "Berço mini cama: 1,33m",
+      "Tinta atóxica",
+      "Berço sofá: 0,97m",
+      "Berço sofá: 0,77m",
+      "Berço sofá: 1,33m",
+      "Produtos com Pés inclusoss",
+      "Guarda roupa: 1,96m",
+      "Guarda roupa: 0,94m",
+      "Guarda roupa: 0,39m",
+      "Para colchão 0,70m x 1,30m",
+      "Cômoda: 0,92m",
+      "Cômoda: 0,95m",
+      "Cômoda: 0,43m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Berço: Branco/Amadeirado",
+        "codigo": "31279",
+        "imagem": null
+      },
+      {
+        "nome": "Guarda roupa: Branco/Amadeirado",
+        "codigo": "12219",
+        "imagem": null
+      },
+      {
+        "nome": "Cômoda: Branco/Amadeirado",
+        "codigo": "30009",
+        "imagem": null
+      },
+      {
+        "nome": "Berço: Branco",
+        "codigo": "61558",
+        "imagem": null
+      },
+      {
+        "nome": "Guarda roupa: Branco",
+        "codigo": "63640",
+        "imagem": null
+      },
+      {
+        "nome": "Cômoda: Branco",
+        "codigo": "63641",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/infantil/p89_0_xref1812.png",
+      "images/infantil/p89_1_xref1814.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 91,
+    "categoria_slug": "infantil",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CAMA JUVENIL",
+    "nome": "Adesivada personagens",
+    "diferenciais": [
+      "Produto 100% MDF -",
+      "Acabamento UV brilhante",
+      "Estrado em madeira dura",
+      "Ideal para colchão 1,50mx0,70m",
+      "Peso suportado 40kg distribuídos e sem impacto.",
+      "Medidas: A: 0,90m, L: 0,79m e P: 1,53m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Máquina",
+        "codigo": "63999",
+        "imagem": null
+      },
+      {
+        "nome": "Princesa",
+        "codigo": "63996",
+        "imagem": null
+      },
+      {
+        "nome": "Vingadores",
+        "codigo": "63998",
+        "imagem": null
+      },
+      {
+        "nome": "Lilo Stich",
+        "codigo": "63997",
+        "imagem": null
+      },
+      {
+        "nome": "Frozen",
+        "codigo": "63995",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/infantil/p91_0_xref1841.png",
+      "images/infantil/p91_1_xref1840.png",
+      "images/infantil/p91_2_xref1843.png",
+      "images/infantil/p91_3_xref1847.png"
+    ],
+    "extraction_warnings": []
+  }
+]

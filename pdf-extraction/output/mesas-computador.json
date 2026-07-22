@@ -1,0 +1,122 @@
+[
+  {
+    "source_pdf_page": 272,
+    "categoria_slug": "mesas-computador",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MESA PARA COMPUTADOR",
+    "nome": "TECH",
+    "diferenciais": [
+      "Design simples e funcional",
+      "Pode ser montada para o lado direito ou esquerdo",
+      "Fabricado em MDP de 15 mm",
+      "Madeira com revestimento aplicado"
+    ],
+    "dimensoes": {
+      "altura": "0,75m",
+      "profundidade": "0,45m",
+      "largura": "1,40m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco Fosco",
+        "codigo": "64235",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "64234",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas-computador/p272_0_xref4382.png",
+      "images/mesas-computador/p272_1_xref4384.png",
+      "images/mesas-computador/p272_2_xref4390.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 273,
+    "categoria_slug": "mesas-computador",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "ESCRIVANINHA",
+    "nome": "Office 2060",
+    "diferenciais": [
+      "Gaveteiro pode ser montado do lado direito ou esquerdo",
+      "Tampo em 25mm",
+      "Gavetas com corrediças metálicas."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "0,76m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Preto",
+        "codigo": "63364",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó",
+        "codigo": "63363",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63199",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas-computador/p273_0_xref4400.png",
+      "images/mesas-computador/p273_1_xref4408.png",
+      "images/mesas-computador/p273_2_xref4404.png",
+      "images/mesas-computador/p273_3_xref4402.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 274,
+    "categoria_slug": "mesas-computador",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MESA OFFICE",
+    "nome": "NT 2070",
+    "diferenciais": [
+      "Espessura do Tampo 15 mm",
+      "Puxador da gaveta alumínio",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "0,75m",
+      "profundidade": "1,08m",
+      "largura": "0,41m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó trend",
+        "codigo": "63204",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62574",
+        "imagem": null
+      },
+      {
+        "nome": "Preto",
+        "codigo": "63362",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas-computador/p274_0_xref4418.png",
+      "images/mesas-computador/p274_1_xref4420.png",
+      "images/mesas-computador/p274_2_xref4416.png",
+      "images/mesas-computador/p274_3_xref4421.png"
+    ],
+    "extraction_warnings": []
+  }
+]

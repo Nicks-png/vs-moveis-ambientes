@@ -1,0 +1,306 @@
+[
+  {
+    "source_pdf_page": 79,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "TRELICHE",
+    "nome": "Nápoles",
+    "diferenciais": [
+      "Fabricado em madeira maciça de reflorestamento Pinus",
+      "Possui acabamento rústico",
+      "Para colchões 0,78m e 0,88m",
+      "Dupla furação"
+    ],
+    "dimensoes": {
+      "altura": "1,80m",
+      "profundidade": "2,00m",
+      "largura": "0,92m"
+    },
+    "variantes": [
+      {
+        "nome": "Castanho",
+        "codigo": "11568",
+        "imagem": null
+      },
+      {
+        "nome": "Imbuia",
+        "codigo": "31531",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p79_0_xref1674.png",
+      "images/beliches-treliches/p79_1_xref1676.png",
+      "images/beliches-treliches/p79_2_xref1678.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 80,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "TRELICHE",
+    "nome": "Hiper",
+    "diferenciais": [
+      "100% eucalipto",
+      "Para colchões 0,88m",
+      "PRODUTO",
+      "100% MADEIRA"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Imbuia",
+        "codigo": "64207",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira",
+        "codigo": "64208",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p80_0_xref1688.png",
+      "images/beliches-treliches/p80_1_xref1690.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 81,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "OLGA C/ESCRIVANINHA",
+    "diferenciais": [
+      "Produto em MDF/MDP",
+      "Cantos arredondados",
+      "Barras laterais em MDF de 25mm",
+      "Barras de proteção em ambos os lados",
+      "Painel da peseira com escrivaninha acoplada",
+      "Estrados em MDF de 6mm",
+      "Ideal para colchões de 0,88m",
+      "05 travessões",
+      "Dispositivo antirruído"
+    ],
+    "dimensoes": {
+      "altura": "1,70m",
+      "profundidade": "0,99m",
+      "largura": "2,44m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "64127",
+        "imagem": null
+      },
+      {
+        "nome": "Amêndoa",
+        "codigo": "62805",
+        "imagem": null
+      },
+      {
+        "nome": "Amêndoa Clean",
+        "codigo": "64126",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p81_0_xref1714.png",
+      "images/beliches-treliches/p81_1_xref1706.png",
+      "images/beliches-treliches/p81_2_xref1704.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 82,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "Madri C e auxiliar",
+    "diferenciais": [
+      "Beliche: Acabamento em pintura UV",
+      "Proteção antiquedas",
+      "Para colchões 0,88m",
+      "Com resistência de até 80 kg distribuidos",
+      "Opções de montagem em duas camas",
+      "**Cama auxiliar vendida separadamente"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Beliche: Branco",
+        "codigo": "63475",
+        "imagem": null
+      },
+      {
+        "nome": "Auxiliar: Branco",
+        "codigo": "63478",
+        "imagem": null
+      },
+      {
+        "nome": "Beliche: Cinamomo/Offwhite",
+        "codigo": "63474",
+        "imagem": null
+      },
+      {
+        "nome": "Auxiliar: Cinamomo",
+        "codigo": "63479",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p82_0_xref1722.png",
+      "images/beliches-treliches/p82_1_xref1724.png",
+      "images/beliches-treliches/p82_2_xref1726.png",
+      "images/beliches-treliches/p82_3_xref1728.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 83,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "Indy e auxiliar",
+    "diferenciais": [
+      "rojetado para colchão de 0,88m",
+      "Prateleira para objetos",
+      "Proteção antiquedas na cama superior",
+      "** Cama auxiliar vendida separadamente"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Auxiliar: Branco",
+        "codigo": "63478",
+        "imagem": null
+      },
+      {
+        "nome": "Beliche: Branco",
+        "codigo": "63476",
+        "imagem": null
+      },
+      {
+        "nome": "Beliche: Cinamomo/Offwhite",
+        "codigo": "63477",
+        "imagem": null
+      },
+      {
+        "nome": "Auxiliar: Cinamomo",
+        "codigo": "63479",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p83_0_xref1736.png",
+      "images/beliches-treliches/p83_1_xref1738.png",
+      "images/beliches-treliches/p83_2_xref1740.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 84,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "Malibu",
+    "diferenciais": [
+      "Fabricado em madeira maciça de reflorestamento Pinus",
+      "Possui acabamento rústico",
+      "Para colchões 0,78m e 0,88m",
+      "Dupla furação",
+      "Opções de montagem em duas camas"
+    ],
+    "dimensoes": {
+      "altura": "1,60m",
+      "profundidade": "2,00m",
+      "largura": "0,92m"
+    },
+    "variantes": [
+      {
+        "nome": "Imbuía",
+        "codigo": "31530",
+        "imagem": null
+      },
+      {
+        "nome": "Castanho",
+        "codigo": "10561",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p84_0_xref1747.png",
+      "images/beliches-treliches/p84_1_xref1748.png",
+      "images/beliches-treliches/p84_2_xref1749.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 85,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "Pérola",
+    "diferenciais": [
+      "Escada de dois degraus e lateral de proteção",
+      "Para colchão 0,88m",
+      "Opção de montagem em duas camas"
+    ],
+    "dimensoes": {
+      "altura": "1,54m",
+      "profundidade": "0,92m",
+      "largura": "1,98m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó",
+        "codigo": "63084",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63083",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p85_0_xref1757.png",
+      "images/beliches-treliches/p85_1_xref1759.png",
+      "images/beliches-treliches/p85_2_xref1760.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 86,
+    "categoria_slug": "beliches-treliches",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "BELICHE",
+    "nome": "Hiper",
+    "diferenciais": [
+      "100% eucalipto",
+      "Para colchões 0,88m",
+      "Opção de montagem em duas camas",
+      "PRODUTO",
+      "100% MADEIRA"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Nogueira",
+        "codigo": "64206",
+        "imagem": null
+      },
+      {
+        "nome": "Imbuia",
+        "codigo": "64205",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/beliches-treliches/p86_0_xref1769.png",
+      "images/beliches-treliches/p86_1_xref1770.png"
+    ],
+    "extraction_warnings": []
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "source_pdf_page": 279,
+    "categoria_slug": "utilidades",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA monobloco quadrada C/4 POLTRONAS DIAMOND",
+    "diferenciais": [
+      "Suporta até 182KG",
+      "Produto exclusivo - patenteado",
+      "Encaixe fácil e seguro",
+      "Montagem fácil",
+      "Uso categoria B - Irrestrito",
+      "Produto Inmetrado e Certificado",
+      "Medida Mesa: A: 0,71m L: 0,90m P: 0,90m",
+      "Medida Poltrona: A: 0,82m L: 0,44m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Poltrona - Preto",
+        "codigo": "64008",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa - Preto",
+        "codigo": "64009",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/utilidades/p279_0_xref4640.png",
+      "images/utilidades/p279_1_xref4642.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 280,
+    "categoria_slug": "utilidades",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA MEET REDONDA C/6 POLTRONAS DIAMOND",
+    "diferenciais": [
+      "Encaixe fácil e seguro",
+      "Montagem fácil",
+      "Uso categoria B - Irrestrito",
+      "Produto Inmetrado e Certificado",
+      "Medida Mesa: A: 0,71m L: 0,90m P: 0,90m",
+      "Medida Poltrona: A: 0,82m L: 0,44m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Poltrona - Preto",
+        "codigo": "64008",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa - Preto",
+        "codigo": "64010",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/utilidades/p280_0_xref4650.png",
+      "images/utilidades/p280_1_xref4652.png"
+    ],
+    "extraction_warnings": []
+  }
+]

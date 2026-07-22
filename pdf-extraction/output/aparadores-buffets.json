@@ -1,0 +1,360 @@
+[
+  {
+    "source_pdf_page": 193,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "RECIFE",
+    "diferenciais": [
+      "Possui tampo com usinagem em ângulo,",
+      "Puxadores modelo cava(embutido na porta)",
+      "Pés em MDF,",
+      "Possui 2 prateleiras.",
+      "Pintura uv"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "profundidade": "1,60m",
+      "largura": "0,41m"
+    },
+    "variantes": [
+      {
+        "nome": "Offwhite/Amêndoa",
+        "codigo": "64216",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p193_0_xref3253.png",
+      "images/aparadores-buffets/p193_1_xref3255.png",
+      "images/aparadores-buffets/p193_2_xref3259.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 194,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "ANDORRA 3 PORTAS",
+    "diferenciais": [
+      "Portas com acabamento em tela Rattan.",
+      "Pés em MDF 25mm",
+      "Puxadores em madeira maciça",
+      "Possui 4 portas articuladas com dobradiças metálicas"
+    ],
+    "dimensoes": {
+      "altura": "0,97m",
+      "profundidade": "0,36m",
+      "largura": "1,14m"
+    },
+    "variantes": [
+      {
+        "nome": "Cedro Rattan",
+        "codigo": "64249",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p194_0_xref3269.png",
+      "images/aparadores-buffets/p194_1_xref3273.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 195,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "ReTRô 5335 4 Portas",
+    "diferenciais": [
+      "Pintura interna na cor do produto",
+      "Portas e laterais de 15mm",
+      "Pés retrô"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "profundidade": "0,38m",
+      "largura": "1,44m"
+    },
+    "variantes": [
+      {
+        "nome": "Acácia madeirado/Reflecta",
+        "codigo": "64021",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira 3D/ Offwhite",
+        "codigo": "64020",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p195_0_xref3287.png",
+      "images/aparadores-buffets/p195_1_xref3285.png",
+      "images/aparadores-buffets/p195_2_xref3286.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 196,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "ReTRô 5336 3 Portas",
+    "diferenciais": [
+      "Pintura interna na cor do produto",
+      "Portas e laterais de 15mm",
+      "Pés retrô"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "profundidade": "0,38m",
+      "largura": "1,09m"
+    },
+    "variantes": [
+      {
+        "nome": "Nogueira 3D/ Offwhite",
+        "codigo": "64022",
+        "imagem": null
+      },
+      {
+        "nome": "Acácia madeirado/Reflecta",
+        "codigo": "64023",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p196_0_xref3297.png",
+      "images/aparadores-buffets/p196_1_xref3299.png",
+      "images/aparadores-buffets/p196_2_xref3295.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 197,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "ReTRô 5337 2 Portas",
+    "diferenciais": [
+      "Pintura interna na cor do produto",
+      "Portas e laterais de 15mm",
+      "Pés retrô"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "profundidade": "0,38m",
+      "largura": "0,80m"
+    },
+    "variantes": [
+      {
+        "nome": "Acácia madeirado/Reflecta",
+        "codigo": "64025",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira 3D/ Offwhite",
+        "codigo": "64024",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p197_0_xref3309.png",
+      "images/aparadores-buffets/p197_1_xref3313.png",
+      "images/aparadores-buffets/p197_2_xref3311.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 198,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "Real 4 Portas",
+    "diferenciais": [
+      "Extrutura em MDP de 15mm",
+      "Pés em PVC de 5cm",
+      "Pintura UV",
+      "Suporta até 30kg"
+    ],
+    "dimensoes": {
+      "altura": "0,97m",
+      "profundidade": "0,36m",
+      "largura": "1,14m"
+    },
+    "variantes": [
+      {
+        "nome": "Pérola/Mel",
+        "codigo": "63386",
+        "imagem": null
+      },
+      {
+        "nome": "Ônix/Mel",
+        "codigo": "63383",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p198_0_xref3321.png",
+      "images/aparadores-buffets/p198_1_xref3323.png",
+      "images/aparadores-buffets/p198_2_xref3325.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 199,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "Real 3 Portas",
+    "diferenciais": [
+      "Extrutura em MDP de 15mm",
+      "Pés em PVC de 5cm",
+      "Pintura UV",
+      "Suporta até 30kg"
+    ],
+    "dimensoes": {
+      "altura": "0,97m",
+      "profundidade": "0,36m",
+      "largura": "0,85m"
+    },
+    "variantes": [
+      {
+        "nome": "Pérola/Mel",
+        "codigo": "63385",
+        "imagem": null
+      },
+      {
+        "nome": "Ônix/Mel",
+        "codigo": "63382",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p199_0_xref3335.png",
+      "images/aparadores-buffets/p199_1_xref3337.png",
+      "images/aparadores-buffets/p199_2_xref3333.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 200,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "BUFFET",
+    "nome": "Real 2 Portas",
+    "diferenciais": [
+      "Extrutura em MDP de 15mm",
+      "Pés em PVC de 5cm",
+      "Pintura UV",
+      "Suporta até 30kg"
+    ],
+    "dimensoes": {
+      "altura": "0,97m",
+      "profundidade": "0,36m",
+      "largura": "0,57m"
+    },
+    "variantes": [
+      {
+        "nome": "Pérola/Mel",
+        "codigo": "63384",
+        "imagem": null
+      },
+      {
+        "nome": "Ônix/Mel",
+        "codigo": "63381",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p200_0_xref3347.png",
+      "images/aparadores-buffets/p200_1_xref3349.png",
+      "images/aparadores-buffets/p200_2_xref3345.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 201,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "APARADOR",
+    "nome": "Cairo",
+    "diferenciais": [
+      "Possui 2 portas, com destaque para o espaço interno",
+      "Pés retrô, dobradiças de pressão",
+      "Puxadores redondos modelo olhal embutido",
+      "Pintura UV",
+      "Prateleiras suportam até: 5kg"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "profundidade": "0,36m",
+      "largura": "0,71m"
+    },
+    "variantes": [
+      {
+        "nome": "Preto",
+        "codigo": "62640",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62641",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63005",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p201_0_xref3357.png",
+      "images/aparadores-buffets/p201_1_xref3363.png",
+      "images/aparadores-buffets/p201_2_xref3359.png",
+      "images/aparadores-buffets/p201_3_xref3361.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 202,
+    "categoria_slug": "aparadores-buffets",
+    "ambiente_label": "SALA",
+    "categoria_label": "SALA",
+    "nome": "FIERO 1,36 FIERO 1,36",
+    "diferenciais": [
+      "Design orgânico com cantos arredondados;",
+      "Pés em madeira maciça, com design exclusivo e acabamento envernizado;",
+      "Tampo em MDF 15mm;",
+      "Prateleira inferior de 25mm"
+    ],
+    "dimensoes": {
+      "altura": "0,76m",
+      "profundidade": "0,31m",
+      "largura": "1,36m"
+    },
+    "variantes": [
+      {
+        "nome": "Offwhite/Cinamomo",
+        "codigo": "64284",
+        "imagem": null
+      },
+      {
+        "nome": "Preto/Nature",
+        "codigo": "62128",
+        "imagem": null
+      },
+      {
+        "nome": "Offwhite/Cinamomo",
+        "codigo": "64284",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/aparadores-buffets/p202_0_xref3375.png",
+      "images/aparadores-buffets/p202_1_xref3373.png"
+    ],
+    "extraction_warnings": []
+  }
+]

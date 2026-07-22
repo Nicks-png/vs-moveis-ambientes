@@ -1,0 +1,498 @@
+[
+  {
+    "source_pdf_page": 64,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Doble 8 gavetas",
+    "diferenciais": [
+      "Puxadores Cava; Moldura em 15 mm",
+      "Reforço estrutural no fundo das gavetas",
+      "Interna 100% na cor do produto"
+    ],
+    "dimensoes": {
+      "altura": "1,16m",
+      "profundidade": "0,45m",
+      "largura": "1,36m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Offwhite",
+        "codigo": "63803",
+        "imagem": null
+      },
+      {
+        "nome": "Branco/Freijó",
+        "codigo": "63805",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Titânio",
+        "codigo": "63804",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p64_0_xref1426.png",
+      "images/comodas/p64_1_xref1422.png",
+      "images/comodas/p64_2_xref1434.png",
+      "images/comodas/p64_3_xref1432.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 65,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Belize Plus",
+    "diferenciais": [
+      "Tampo de MDF usinado com pintura de borda",
+      "04 gavetas com corrediças telescópicas",
+      "Primeira gaveta com chave",
+      "Puxadores de MDF revestidos",
+      "Espelho incluso 1,42x0,30 m"
+    ],
+    "dimensoes": {
+      "altura": "1,61m",
+      "profundidade": "0,41m",
+      "largura": "1,09m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62510",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Offwhite",
+        "codigo": "63806",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p65_0_xref1446.png",
+      "images/comodas/p65_1_xref1448.png",
+      "images/comodas/p65_2_xref1452.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 66,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Verona",
+    "diferenciais": [
+      "Puxadores de MDF revestidos",
+      "02 portas com cabideiro interno",
+      "Interna 100% na cor do produto",
+      "08 gavetas"
+    ],
+    "dimensoes": {
+      "altura": "1,24m",
+      "profundidade": "0,45m",
+      "largura": "1,25m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Titanium",
+        "codigo": "63808",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62507",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Offwhite",
+        "codigo": "63807",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p66_0_xref1466.png",
+      "images/comodas/p66_1_xref1468.png",
+      "images/comodas/p66_2_xref1470.png",
+      "images/comodas/p66_3_xref1464.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 67,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Jade",
+    "diferenciais": [
+      "Tampo MDP DE 25mm",
+      "Base MDP 15mm",
+      "Trava nas gavetas",
+      "Com rodízios"
+    ],
+    "dimensoes": {
+      "altura": "0,98m",
+      "profundidade": "0,44m",
+      "largura": "1,37m"
+    },
+    "variantes": [
+      {
+        "nome": "Mel",
+        "codigo": "64344",
+        "imagem": null
+      },
+      {
+        "nome": "Mel/Pérola",
+        "codigo": "62204",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62203",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p67_0_xref1480.png",
+      "images/comodas/p67_1_xref1486.png",
+      "images/comodas/p67_2_xref1482.png",
+      "images/comodas/p67_3_xref1484.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 68,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Marabá 6 gavetas",
+    "diferenciais": [
+      "01 porta com 03 prateleiras",
+      "06 amplas gavetas",
+      "01 ampla prateleira externa",
+      "Puxadores em ABS"
+    ],
+    "dimensoes": {
+      "altura": "1,63m",
+      "profundidade": "0,40m",
+      "largura": "0,96m"
+    },
+    "variantes": [
+      {
+        "nome": "Jatobá/Areia",
+        "codigo": "62851",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62670",
+        "imagem": null
+      },
+      {
+        "nome": "Jatobá",
+        "codigo": "62850",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p68_0_xref1498.png",
+      "images/comodas/p68_1_xref1500.png",
+      "images/comodas/p68_2_xref1496.png",
+      "images/comodas/p68_3_xref1502.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 69,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA C/ SAPATEIRA",
+    "nome": "DAKOTA",
+    "diferenciais": [
+      "Frente em MDF",
+      "Puxadores Flex"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Nogueira/Offwhite",
+        "codigo": "64041",
+        "imagem": null
+      },
+      {
+        "nome": "Reflecta/Acácia",
+        "codigo": "64040",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p69_0_xref1513.png",
+      "images/comodas/p69_1_xref1515.png",
+      "images/comodas/p69_2_xref1511.png",
+      "images/comodas/p69_3_xref1519.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 70,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Pinhais 2.4",
+    "diferenciais": [
+      "Puxadores em MDF revestidos",
+      "Pés em PVC",
+      "04 Gavetas com corrediças telescópicas",
+      "01 Cabideiro/calceiro de alumínio",
+      "02 Amplas prateleiras",
+      "Tampo suporta até 15 kg"
+    ],
+    "dimensoes": {
+      "altura": "1,05m",
+      "profundidade": "0,40m",
+      "largura": "1,30m"
+    },
+    "variantes": [
+      {
+        "nome": "Jatobá",
+        "codigo": "63835",
+        "imagem": null
+      },
+      {
+        "nome": "Jatobá/Areia",
+        "codigo": "63836",
+        "imagem": null
+      },
+      {
+        "nome": "Jatobá/Grafite",
+        "codigo": "63837",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p70_0_xref1539.png",
+      "images/comodas/p70_1_xref1543.png",
+      "images/comodas/p70_2_xref1541.png",
+      "images/comodas/p70_3_xref1545.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 71,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Emas",
+    "diferenciais": [
+      "Tampo MDP DE 25mm",
+      "Laterais MDP 12mm",
+      "Chave na 1° gaveta"
+    ],
+    "dimensoes": {
+      "altura": "1,10m",
+      "profundidade": "0,43m",
+      "largura": "0,68m"
+    },
+    "variantes": [
+      {
+        "nome": "Mel",
+        "codigo": "64343",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62210",
+        "imagem": null
+      },
+      {
+        "nome": "Mel/Pérola",
+        "codigo": "62209",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p71_0_xref1555.png",
+      "images/comodas/p71_1_xref1561.png",
+      "images/comodas/p71_2_xref1559.png",
+      "images/comodas/p71_3_xref1557.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 72,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA C/ SAPATEIRA",
+    "nome": "DELTA",
+    "diferenciais": [
+      "Espaço interno amplo",
+      "Espaço para video"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Nogueira/Offwhite",
+        "codigo": "64042",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "64043",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p72_0_xref1570.png",
+      "images/comodas/p72_1_xref1571.png",
+      "images/comodas/p72_2_xref1572.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 73,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA C/ SAPATEIRA",
+    "nome": "Ski",
+    "diferenciais": [
+      "Tampo MDP 15mm",
+      "Corrediças metálicas"
+    ],
+    "dimensoes": {
+      "altura": "1,00m",
+      "profundidade": "0,43m",
+      "largura": "0,97m"
+    },
+    "variantes": [
+      {
+        "nome": "Mel",
+        "codigo": "64345",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62207",
+        "imagem": null
+      },
+      {
+        "nome": "Mel/Pérola",
+        "codigo": "62208",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p73_0_xref1588.png",
+      "images/comodas/p73_1_xref1582.png",
+      "images/comodas/p73_2_xref1584.png",
+      "images/comodas/p73_3_xref1586.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 74,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA C/ SAPATEIRA",
+    "nome": "Fit 1.4",
+    "diferenciais": [
+      "Corrediças metálicas",
+      "Possui 4 gavetas e 1 porta com prateleira",
+      "Puxadores em PVC."
+    ],
+    "dimensoes": {
+      "altura": "1,07m",
+      "profundidade": "0,39m",
+      "largura": "0,90m"
+    },
+    "variantes": [
+      {
+        "nome": "Jequitibá",
+        "codigo": "63180",
+        "imagem": null
+      },
+      {
+        "nome": "Jequitibá/Offwhite",
+        "codigo": "63181",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63553",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p74_0_xref1598.png",
+      "images/comodas/p74_1_xref1602.png",
+      "images/comodas/p74_2_xref1600.png",
+      "images/comodas/p74_3_xref1604.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 75,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "Mobi",
+    "diferenciais": [
+      "Puxadores em EPS",
+      "Pés inclusoss"
+    ],
+    "dimensoes": {
+      "altura": "1,05m",
+      "profundidade": "0,40m",
+      "largura": "0,50m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Offwhite",
+        "codigo": "63810",
+        "imagem": null
+      },
+      {
+        "nome": "Flex Branco/Rosa",
+        "codigo": "62514",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p75_0_xref1616.png",
+      "images/comodas/p75_1_xref1618.png",
+      "images/comodas/p75_2_xref1622.png",
+      "images/comodas/p75_3_xref1620.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 76,
+    "categoria_slug": "comodas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CÔMODA",
+    "nome": "CAIRO 4 GAVETAS",
+    "diferenciais": [
+      "Puxadores na cor do produto"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Flex - Nogueira",
+        "codigo": "64044",
+        "imagem": null
+      },
+      {
+        "nome": "Flex - Nogueira/Offwhite",
+        "codigo": "64044",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/comodas/p76_0_xref1632.png",
+      "images/comodas/p76_1_xref1634.png",
+      "images/comodas/p76_2_xref1635.png",
+      "images/comodas/p76_3_xref1639.png"
+    ],
+    "extraction_warnings": []
+  }
+]

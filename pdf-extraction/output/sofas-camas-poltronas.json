@@ -1,0 +1,247 @@
+[
+  {
+    "source_pdf_page": 250,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "SOFANETE",
+    "nome": "Esther",
+    "diferenciais": [],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Bege/Marrom",
+        "codigo": "63278",
+        "imagem": null
+      },
+      {
+        "nome": "Cinza/Preto",
+        "codigo": "63281",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p250_0_xref4027.png",
+      "images/sofas-camas-poltronas/p250_1_xref4029.png",
+      "images/sofas-camas-poltronas/p250_2_xref4031.png",
+      "images/sofas-camas-poltronas/p250_3_xref4033.png"
+    ],
+    "extraction_warnings": [
+      "sem diferenciais extraídos"
+    ]
+  },
+  {
+    "source_pdf_page": 251,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "SOFANETE",
+    "nome": "Laila",
+    "diferenciais": [
+      "Espuma do assento D23 e D20 no encosto",
+      "Percinta elástica com molas espirais",
+      "Abertura de catraca",
+      "Suporta até 110kg por assento",
+      "Madeira eucalipto de reflorestamento"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Bege corino",
+        "codigo": "63260",
+        "imagem": null
+      },
+      {
+        "nome": "Preto corino",
+        "codigo": "61911",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p251_0_xref4043.png",
+      "images/sofas-camas-poltronas/p251_1_xref4045.png",
+      "images/sofas-camas-poltronas/p251_2_xref4049.png",
+      "images/sofas-camas-poltronas/p251_3_xref4047.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 252,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "SOFANETE",
+    "nome": "Amora",
+    "diferenciais": [],
+    "dimensoes": {
+      "_raw": [
+        "0,90m",
+        "1,38m",
+        "1,38m",
+        "0,97m",
+        "1,86m",
+        "0,45m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Bouclé Marrom",
+        "codigo": "63261",
+        "imagem": null
+      },
+      {
+        "nome": "Bouclé Azul",
+        "codigo": "63380",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p252_0_xref4067.png",
+      "images/sofas-camas-poltronas/p252_1_xref4069.png",
+      "images/sofas-camas-poltronas/p252_2_xref4071.png",
+      "images/sofas-camas-poltronas/p252_3_xref4073.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente",
+      "sem diferenciais extraídos"
+    ]
+  },
+  {
+    "source_pdf_page": 253,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "SOFANETE",
+    "nome": "Lady Dai",
+    "diferenciais": [
+      "Espuma do assento D20",
+      "Espuma das braços D23",
+      "Percinta de borracha",
+      "Abertura manual",
+      "Suporta até 110kg por assento",
+      "Possui bolso lateral",
+      "Almofadas com fibra de silicone"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cinza bouclé",
+        "codigo": "63797",
+        "imagem": null
+      },
+      {
+        "nome": "Marrom bouclé",
+        "codigo": "63798",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p253_0_xref4081.png",
+      "images/sofas-camas-poltronas/p253_1_xref4083.png",
+      "images/sofas-camas-poltronas/p253_2_xref4085.png",
+      "images/sofas-camas-poltronas/p253_3_xref4089.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 254,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "POLTRONA",
+    "nome": "Papai Ônix",
+    "diferenciais": [
+      "Espuma do assento D23",
+      "Espuma das braços D20",
+      "Percinta elástica",
+      "2 estágios de abertura"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Marrom bouclé",
+        "codigo": "63271",
+        "imagem": null
+      },
+      {
+        "nome": "Cinza bouclé",
+        "codigo": "63272",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p254_0_xref4101.png",
+      "images/sofas-camas-poltronas/p254_1_xref4103.png",
+      "images/sofas-camas-poltronas/p254_2_xref4105.png",
+      "images/sofas-camas-poltronas/p254_3_xref4107.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 255,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "POLTRONA",
+    "nome": "AURA",
+    "diferenciais": [
+      "Estrutura em madeira de eucalipto",
+      "Assento em espuma D23, suporta até 70kg",
+      "Pés em MDF",
+      "Tecido veludo"
+    ],
+    "dimensoes": {
+      "altura": "0,84m",
+      "profundidade": "0,69m",
+      "largura": "0,86m"
+    },
+    "variantes": [
+      {
+        "nome": "Veludo Bege",
+        "codigo": "64168",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Grafite",
+        "codigo": "64167",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p255_0_xref4115.png",
+      "images/sofas-camas-poltronas/p255_1_xref4117.png",
+      "images/sofas-camas-poltronas/p255_2_xref4121.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 256,
+    "categoria_slug": "sofas-camas-poltronas",
+    "ambiente_label": "SALA",
+    "categoria_label": "POLTRONA",
+    "nome": "MAYA",
+    "diferenciais": [
+      "Estrutura em madeira de eucalipto",
+      "Assento em espuma D23, suporta até 70kg",
+      "Pés em MDF",
+      "Tecido veludo"
+    ],
+    "dimensoes": {
+      "altura": "0,95m",
+      "profundidade": "0,89m",
+      "largura": "0,65m"
+    },
+    "variantes": [
+      {
+        "nome": "Veludo Grafite",
+        "codigo": "64165",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Bege",
+        "codigo": "64166",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas-camas-poltronas/p256_0_xref4129.png",
+      "images/sofas-camas-poltronas/p256_1_xref4131.png",
+      "images/sofas-camas-poltronas/p256_2_xref4135.png"
+    ],
+    "extraction_warnings": []
+  }
+]

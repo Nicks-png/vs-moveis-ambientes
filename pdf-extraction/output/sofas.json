@@ -1,0 +1,753 @@
+[
+  {
+    "source_pdf_page": 232,
+    "categoria_slug": "sofas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "KONRAD CANTO 3,25 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto devidamente tratada e aparelhada",
+      "Percintas elasticas no encosto e assento",
+      "Assento bordado e retrátil, composto por espuma D23,",
+      "Possui molas ensacadas e molas espirais bonnel e rodízios em silicone.",
+      "Encosto bordado e reclinável por meio de aatraca metálica de 5 estágios,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Braços compostos de espumas D20",
+      "Pés em madeira"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "3,25m",
+        "1,13m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Cinza Lautec",
+        "codigo": "64351",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p232_0_xref3777.png",
+      "images/sofas/p232_1_xref3781.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 233,
+    "categoria_slug": "sofas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "KONRAD 2,90 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto tratada e chapas de MDF",
+      "Percintas elásticas no encosto e assento",
+      "Assento bordado e retrátil, composto por espuma D23,",
+      "Possui molas ensacadas e molas espirais bonnel e rodízios em silicone.",
+      "Encosto bordado e reclinável por meio de catraca metálica de 5 estágios,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços compostos de espumas D20"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,90m",
+        "1,13m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Boucle Cinza",
+        "codigo": "64271",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p233_0_xref3789.png",
+      "images/sofas/p233_1_xref3793.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 234,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "BAHREIN 2,50 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto devidamente tratada e aparelhada com reforços e cantoneiras e chapas de MDF",
+      "Percintas elásticas no encosto e assento",
+      "Assento retrátil em tubo, composto por espuma D23,",
+      "Possui molas espirais bonnel e molas ensacadas com rodízios em silicone.",
+      "Encosto reclinável por meio de catraca metálica de 5 estágios,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços 100% fibra"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,50m",
+        "1,15m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Boucle Cinza",
+        "codigo": "64264",
+        "imagem": null
+      },
+      {
+        "nome": "Boucle Marrom",
+        "codigo": "64265",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p234_0_xref3805.png",
+      "images/sofas/p234_1_xref3807.png",
+      "images/sofas/p234_2_xref3811.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 235,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "KONRAD 2,50 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto devidamente tratada e aparelhada com reforços e cantoneiras e chapas de MDF",
+      "Percintas elásticas no encosto e assento",
+      "Assento bordado e retrátil, composto por espuma D23,",
+      "Possui molas ensacadas e molas espirais bonnel e rodízios em silicone.",
+      "Encosto bordado e reclinável por meio de catraca metálica de 5 estágios,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços compostos de espumas D20"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,50m",
+        "1,13m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Boucle Marrom",
+        "codigo": "64270",
+        "imagem": null
+      },
+      {
+        "nome": "Boucle Cinza",
+        "codigo": "64269",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p235_0_xref3819.png",
+      "images/sofas/p235_1_xref3821.png",
+      "images/sofas/p235_2_xref3825.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 236,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "BAHREIN 2,30 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto devidamente tratada e aparelhada com reforços e cantoneiras e chapas de MDF",
+      "Percintas elasticas no encosto e assento",
+      "Assento retrátil em tubo, composto por espuma D23,",
+      "Possui molas espirais bonnel e molas ensacaddas com rodízios em silicone.",
+      "Encosto reclinável por meio de catraca metálica de 5 estágio,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços 100% fibra"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,30m",
+        "1,15m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Boucle Cinza",
+        "codigo": "64262",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Luxor Azul",
+        "codigo": "64263",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p236_0_xref3833.png",
+      "images/sofas/p236_1_xref3835.png",
+      "images/sofas/p236_2_xref3839.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 237,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "KONRAD 2,30 DUPLO MOLEJO",
+    "diferenciais": [
+      "Madeira de eucalipto devidamente tratada e aparelhada com reforços e cantoneiras e chapas de MDF",
+      "Percintas elásticas no encosto e assento",
+      "Assento bordado e retrátil, composto por espuma d23,",
+      "Possui molas ensacadas e molas espirais bonnel e rodízios em silicone.",
+      "Encosto bordado e reclinável por meio de catraca metálica de 5 estágios,",
+      "Almofadas do encosto com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços compostos de espumas D20"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,30m",
+        "1,13m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Boucle Cinza",
+        "codigo": "64267",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Luxor Azul",
+        "codigo": "64268",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p237_0_xref3847.png",
+      "images/sofas/p237_1_xref3849.png",
+      "images/sofas/p237_2_xref3853.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 238,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "Barcelona 2.30M",
+    "diferenciais": [
+      "Reclinável por meio de catraca blindada 5 estágios;",
+      "Composto por espuma D-26",
+      "Suporta até 130kg por assento",
+      "Estofado bipartido."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Marrom",
+        "codigo": "63832",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "63831",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p238_0_xref3861.png",
+      "images/sofas/p238_1_xref3863.png",
+      "images/sofas/p238_2_xref3865.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 239,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "IMPERATRIZ 2,30",
+    "diferenciais": [
+      "Retrátil e reclinável,",
+      "Estrutura em madeira de eucalipto,",
+      "Encosto 100% em fibra siliconada,",
+      "Assentos bordados,",
+      "Mecanismo reclinável com até 5 posições.",
+      "Sistema retrátil com rodízios,",
+      "Revestido em tecido veludo,",
+      "Estrutura reforçada, suportando até 90 kg por assento."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,30m",
+        "1,00m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Veludo Grafite",
+        "codigo": "64164",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Bege",
+        "codigo": "64163",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p239_0_xref3873.png",
+      "images/sofas/p239_1_xref3875.png",
+      "images/sofas/p239_2_xref3879.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 240,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "Barcelona 2.10M",
+    "diferenciais": [
+      "Reclinável por meio de catraca blindada 5 estágios;",
+      "Composto por espuma D-26",
+      "Suporta até 130kg por assento",
+      "Estofado bipartido."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,10m",
+        "1,08m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Marrom",
+        "codigo": "63308",
+        "imagem": null
+      },
+      {
+        "nome": "Azul",
+        "codigo": "63310",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "63531",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p240_0_xref3889.png",
+      "images/sofas/p240_1_xref3887.png",
+      "images/sofas/p240_2_xref3891.png",
+      "images/sofas/p240_3_xref3893.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 241,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "LISBOA 2,10",
+    "diferenciais": [
+      "Retrátil e reclinável",
+      "Assento espuma D26, com manta siliconada 150g e molas espirais",
+      "Percinta elástica",
+      "Suporta 120kg",
+      "Encosto maior",
+      "3 catrácas blindadas com fibra e espuma",
+      "Braço espuma D26",
+      "Madeira reflorestada eucalipto"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,10m",
+        "1,00m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Azul",
+        "codigo": "64321",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "64103",
+        "imagem": null
+      },
+      {
+        "nome": "Prata",
+        "codigo": "64102",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p241_0_xref3903.png",
+      "images/sofas/p241_1_xref3907.png",
+      "images/sofas/p241_2_xref3901.png",
+      "images/sofas/p241_3_xref3905.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 242,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "IMPERATRIZ 2,00",
+    "diferenciais": [
+      "Retrátil e reclinável,",
+      "Estrutura em madeira de eucalipto,",
+      "Encosto 100% em fibra siliconada,",
+      "Assentos bordados,",
+      "Mecanismo reclinável com até 5 posições.",
+      "Sistema retrátil com rodízios,",
+      "Revestido em tecido veludo,",
+      "Estrutura reforçada, suportando até 90 kg por assento."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,00m",
+        "1,00m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Veludo Grafite",
+        "codigo": "64161",
+        "imagem": null
+      },
+      {
+        "nome": "Veludo Bege",
+        "codigo": "64162",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p242_0_xref3915.png",
+      "images/sofas/p242_1_xref3917.png",
+      "images/sofas/p242_2_xref3921.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 243,
+    "categoria_slug": "sofas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "TEXAS 2,20 S/CAIXA MOLAS BONNEL",
+    "diferenciais": [
+      "Madeira de eucalipto tratada, cantoneiras e chapas de MDF",
+      "Percintas elásticas no encosto e assento",
+      "Assento retrátil em tubo, composto por espuma D23,",
+      "PossuI molas espirais bonnel e rodízios em silicone.",
+      "Encosto reclinável por meio de catraca metálica",
+      "3 estágios que proporciona a opção de sofá cama,",
+      "Almofadas com enchimento de fibra siliconada",
+      "Pés em madeira",
+      "Braços com espuma D20"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,20m",
+        "1,05m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Linho cinza",
+        "codigo": "64272",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p243_0_xref3929.png",
+      "images/sofas/p243_1_xref3933.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 244,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "MADRI 2,20",
+    "diferenciais": [
+      "Madeira 100% reflorestada, cantoneira e chapas de compensado",
+      "Percintas elásticas no encosto e assento",
+      "Assento retrátil em tubo, composto por espuma D26,",
+      "Possui molas espirais bonnel e molas ensacaddas com rodízios em silicone.",
+      "Encosto reclinável por meio de catraca metálica de 3 estágio,",
+      "Almofadas do encosto com enchimento de 50% fibra e 50% flocos de espumas",
+      "Pés em EPS cor tabaco",
+      "Braço fixo composto por espuma D26"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,20m",
+        "1,00m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Marrom",
+        "codigo": "64353",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "64352",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p244_0_xref3942.png",
+      "images/sofas/p244_1_xref3944.png",
+      "images/sofas/p244_2_xref3948.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 245,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "Mônaco 2,00M",
+    "diferenciais": [
+      "Reclinável por meio de catraca blindada 5 estágios",
+      "Composto por espuma D26",
+      "Suporta até 120kg por assento"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,00m",
+        "0,84m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Grafite",
+        "codigo": "63313",
+        "imagem": null
+      },
+      {
+        "nome": "Marrom",
+        "codigo": "63311",
+        "imagem": null
+      },
+      {
+        "nome": "Azul",
+        "codigo": "63312",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p245_0_xref3959.png",
+      "images/sofas/p245_1_xref3957.png",
+      "images/sofas/p245_2_xref3961.png",
+      "images/sofas/p245_3_xref3963.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 246,
+    "categoria_slug": "sofas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "LIVING GRÉCIA 1,80",
+    "diferenciais": [
+      "Braços fixo com espuma D26",
+      "Encosto fixo e almofadas soltas 100% fibra",
+      "Assento espuma D26",
+      "Percinta elástica",
+      "Suporta 120kg",
+      "Estrutura madeira eucalipto reflorestamento",
+      "Pés em madeira maciça"
+    ],
+    "dimensoes": {
+      "altura": "0,85m",
+      "profundidade": "1,80m",
+      "largura": "0,78m"
+    },
+    "variantes": [
+      {
+        "nome": "Veludo Prata",
+        "codigo": "64322",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p246_0_xref3971.png",
+      "images/sofas/p246_1_xref3975.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 247,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "Turquia 3 e 2 lugares",
+    "diferenciais": [
+      "Composto por espuma D-26",
+      "Suporta até 120kg por assento",
+      "Almofadas soltas"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "0,87m",
+        "0,69m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Grafite",
+        "codigo": "63315",
+        "imagem": null
+      },
+      {
+        "nome": "Marrom",
+        "codigo": "63314",
+        "imagem": null
+      },
+      {
+        "nome": "Camurça",
+        "codigo": "63316",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p247_0_xref3985.png",
+      "images/sofas/p247_1_xref3983.png",
+      "images/sofas/p247_2_xref3989.png",
+      "images/sofas/p247_3_xref3987.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 248,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO CANTO",
+    "nome": "Veneza",
+    "diferenciais": [
+      "Composto por espuma D-26",
+      "Suporta até 120kg por assento",
+      "Almofadas soltas"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "0,87m",
+        "1,22m",
+        "1,90m",
+        "1,70m",
+        "0,68m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Camurça",
+        "codigo": "63319",
+        "imagem": null
+      },
+      {
+        "nome": "Marrom",
+        "codigo": "63317",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "63318",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p248_0_xref3999.png",
+      "images/sofas/p248_1_xref4001.png",
+      "images/sofas/p248_2_xref3997.png",
+      "images/sofas/p248_3_xref4003.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 249,
+    "categoria_slug": "sofas",
+    "ambiente_label": "SALA",
+    "categoria_label": "ESTOFADO",
+    "nome": "SaFIRA 1.50",
+    "diferenciais": [
+      "Extra macio",
+      "Assento de almofada inteiriça",
+      "Encosto removível",
+      "Conforto em Fibra siliconada",
+      "Suporta 100kg",
+      "Estofado com toque macio e refinado"
+    ],
+    "dimensoes": {
+      "altura": "0,90m",
+      "profundidade": "1,50m",
+      "largura": "0,70m"
+    },
+    "variantes": [
+      {
+        "nome": "Azul",
+        "codigo": "64355",
+        "imagem": null
+      },
+      {
+        "nome": "Bege",
+        "codigo": "64356",
+        "imagem": null
+      },
+      {
+        "nome": "Grafite",
+        "codigo": "64354",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/sofas/p249_0_xref4013.png",
+      "images/sofas/p249_1_xref4019.png",
+      "images/sofas/p249_2_xref4011.png",
+      "images/sofas/p249_3_xref4015.png"
+    ],
+    "extraction_warnings": []
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "source_pdf_page": 153,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "Pia Pop 1.20",
+    "diferenciais": [
+      "Puxador Alça Abs 128mm",
+      "Abertura De 90°; MDP 15mm",
+      "Puxador Astra 128 mm; 5 Kg"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Aéreo: Noce/Off White",
+        "codigo": "62649",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Noce/Off White",
+        "codigo": "62595",
+        "imagem": null
+      },
+      {
+        "nome": "Aéreo: Branco",
+        "codigo": "62648",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Branco",
+        "codigo": "62160",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p153_0_xref2799.png",
+      "images/balcoes-pias/p153_1_xref2801.png",
+      "images/balcoes-pias/p153_2_xref2807.png",
+      "images/balcoes-pias/p153_3_xref2803.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 154,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "PIA",
+    "nome": "Inox C/ VÁLVULA",
+    "diferenciais": [
+      "Estrutura em aço inox",
+      "Superfície polida",
+      "Base preenchida por concreto usinado",
+      "Desenho com traçado em alto relevo para escoamento da água"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Pia 1,20: Inox",
+        "codigo": "63418",
+        "imagem": null
+      },
+      {
+        "nome": "Pia 1,50: Inox",
+        "codigo": "63419",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p154_0_xref2819.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 155,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "CONJUNTO",
+    "nome": "Mila",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças de pressão",
+      "Corrediças metálicas"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Armário: 1,20: Branco brilho",
+        "codigo": "63361",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20: Branco brilho",
+        "codigo": "63358",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 1,20: Freijó/Grafite",
+        "codigo": "63360",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20: Freijó/Grafite",
+        "codigo": "63357",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 1,20: Freijó/Offwhite",
+        "codigo": "63359",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20: Freijó/Offwhite",
+        "codigo": "63356",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p155_0_xref2827.png",
+      "images/balcoes-pias/p155_1_xref2829.png",
+      "images/balcoes-pias/p155_2_xref2833.png",
+      "images/balcoes-pias/p155_3_xref2831.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 156,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO COOKTOP",
+    "nome": "Gold",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças metálicas de pressão",
+      "Corrediças metálicas;",
+      "Porta com pistão à gás",
+      "Possui espaço para cooktop de 5 bocas"
+    ],
+    "dimensoes": {
+      "altura": "0,92m",
+      "profundidade": "0,51m",
+      "largura": "1,15m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63232",
+        "imagem": null
+      },
+      {
+        "nome": "Branco brilho",
+        "codigo": "63233",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p156_0_xref2841.png",
+      "images/balcoes-pias/p156_1_xref2843.png",
+      "images/balcoes-pias/p156_2_xref2845.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 157,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO COOKTOP",
+    "nome": "Turim",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Porta com pistão à gás",
+      "Possui espaço para cooktop de 4 bocas."
+    ],
+    "dimensoes": {
+      "altura": "0,92m",
+      "profundidade": "0,76m",
+      "largura": "0,51m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63230",
+        "imagem": null
+      },
+      {
+        "nome": "Branco brilho",
+        "codigo": "63231",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p157_0_xref2853.png",
+      "images/balcoes-pias/p157_1_xref2855.png",
+      "images/balcoes-pias/p157_2_xref2857.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 162,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COZINHA",
+    "nome": "Denver Duna",
+    "diferenciais": [
+      "Puxadores em ABS"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "0,80m",
+        "0,61m",
+        "0,38m",
+        "0,80m",
+        "0,61m",
+        "0,38m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62333",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62334",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p162_0_xref2931.png",
+      "images/balcoes-pias/p162_1_xref2933.png",
+      "images/balcoes-pias/p162_2_xref2935.png",
+      "images/balcoes-pias/p162_3_xref2937.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  }
+]

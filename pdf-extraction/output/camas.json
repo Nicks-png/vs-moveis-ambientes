@@ -1,0 +1,70 @@
+[
+  {
+    "source_pdf_page": 55,
+    "categoria_slug": "camas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CAMA",
+    "nome": "PANTANEIRA PINUS EXPORTAÇÃO",
+    "diferenciais": [
+      "Cabeceira 1.20 de altura",
+      "Bitola 7x3",
+      "Estrado reforçado",
+      "Madeira tipo pinus exportação",
+      "PRODUTO",
+      "100% MADEIRA"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Solteiro - Castanho claro",
+        "codigo": "64334",
+        "imagem": null
+      },
+      {
+        "nome": "Casal - Castanho Claro",
+        "codigo": "64333",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/camas/p55_0_xref1284.png",
+      "images/camas/p55_1_xref1286.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 56,
+    "categoria_slug": "camas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CAMA",
+    "nome": "SOFIA CASAL",
+    "diferenciais": [
+      "Poduto 100% MDF(sarrafos em madeira dura 45 x 22mm )",
+      "Acompanha 5º/6º pés",
+      "Acabamento uv fosco",
+      "Estrado reforçado -",
+      "Peso suportado 180kg distribuídos sem impacto",
+      "Pés 1000 x 80 x 25mm.",
+      "Medidas: A: 1,03m, L: 1,40m e P: 1,95m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Nature/Offwhite",
+        "codigo": "64003",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "64004",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/camas/p56_0_xref1296.png",
+      "images/camas/p56_1_xref1298.png",
+      "images/camas/p56_2_xref1302.png"
+    ],
+    "extraction_warnings": []
+  }
+]

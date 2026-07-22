@@ -1,0 +1,807 @@
+[
+  {
+    "source_pdf_page": 131,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Pulse",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças metálicas com amortecedor",
+      "Puxadores em alumínio",
+      "Pés reguláveis",
+      "Porta com abertura de feixo magnético"
+    ],
+    "dimensoes": {
+      "altura": "2,05m",
+      "profundidade": "0,47m",
+      "largura": "2,00m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Vanilla Cp riscatto freijó",
+        "codigo": "63126",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p131_0_xref2410.png",
+      "images/kits/p131_1_xref2416.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 132,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "APOLLO 8 PORTAS",
+    "diferenciais": [
+      "Estrutura do produto e prateleiras em MDP 15mm",
+      "Gavetas com corrediças telescópicas",
+      "Puxadores de MDF",
+      "Pés de plástico com regulagem de altura"
+    ],
+    "dimensoes": {
+      "altura": "2,01m",
+      "profundidade": "0,45m",
+      "largura": "2,42m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Areia",
+        "codigo": "64172",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Preto",
+        "codigo": "64173",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p132_0_xref2454.png",
+      "images/kits/p132_1_xref2448.png",
+      "images/kits/p132_2_xref2452.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 133,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "MEGA 9 PORTAS",
+    "diferenciais": [
+      "Amplo espaço interno",
+      "Dobradiças metálicas",
+      "Acabamento em verniz alto-brilho"
+    ],
+    "dimensoes": {
+      "altura": "2,00m",
+      "profundidade": "0,45m",
+      "largura": "2,08m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Grafite",
+        "codigo": "64091",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Branco",
+        "codigo": "64090",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p133_0_xref2466.png",
+      "images/kits/p133_1_xref2462.png",
+      "images/kits/p133_2_xref2464.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 134,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "TREVISO 1,60",
+    "diferenciais": [
+      "Espaço para forno ou microondas",
+      "Puxadores PVC Retrô",
+      "Amplo espaço interno",
+      "Portas Frisadas",
+      "Pés reguláveis",
+      "Porta com pistão",
+      "Corrediças telescópicas",
+      "Frente em MDF",
+      "Pintura interna da cor do produto"
+    ],
+    "dimensoes": {
+      "altura": "1,94m",
+      "profundidade": "0,45m",
+      "largura": "1,60m"
+    },
+    "variantes": [
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Reflecta/Acácia",
+        "codigo": "64038",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p134_0_xref2475.png",
+      "images/kits/p134_1_xref2479.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 135,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "NATURE 8 PORTAS",
+    "diferenciais": [
+      "Dobradiças slowmotionmotion",
+      "Pés reguláveis",
+      "Puxadores em alumínio",
+      "Corrediças telescópicas",
+      "Amplo espaço interno",
+      "Nichos decorativos"
+    ],
+    "dimensoes": {
+      "altura": "2,05m",
+      "profundidade": "0,41m",
+      "largura": "1,94m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Soft",
+        "codigo": "64072",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Caramelo",
+        "codigo": "64073",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p135_0_xref2491.png",
+      "images/kits/p135_1_xref2487.png",
+      "images/kits/p135_2_xref2489.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 136,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Ferrara",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças metálicas",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,98m",
+      "profundidade": "0,39m",
+      "largura": "1,80m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Supremo/Cp ripado freijó",
+        "codigo": "63129",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "63130",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p136_0_xref2503.png",
+      "images/kits/p136_1_xref2509.png",
+      "images/kits/p136_2_xref2507.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 137,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "SELENA 6 PORTAS",
+    "diferenciais": [
+      "Amplo espaço interno",
+      "Puxadores em madeira",
+      "Dobradiças metálicas",
+      "Acabamento em verniz alto-brilho"
+    ],
+    "dimensoes": {
+      "altura": "1,94m",
+      "profundidade": "0,395m",
+      "largura": "1,82m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Branco",
+        "codigo": "64088",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Grafite",
+        "codigo": "64089",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p137_0_xref2537.png",
+      "images/kits/p137_1_xref2533.png",
+      "images/kits/p137_2_xref2535.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 138,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "BOTANIKA 6 PORTAS",
+    "diferenciais": [
+      "Pés reguláveis",
+      "Corrediças telescópicas",
+      "Amplo espaço interno",
+      "Acabamento porta embutida",
+      "Dobradiças Slowmotion"
+    ],
+    "dimensoes": {
+      "altura": "2,07m",
+      "profundidade": "0,41m",
+      "largura": "1,79m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Caramelo",
+        "codigo": "64070",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Soft",
+        "codigo": "64069",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p138_0_xref2549.png",
+      "images/kits/p138_1_xref2547.png",
+      "images/kits/p138_2_xref2551.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 139,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Montesa",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças metálicas",
+      "Corrediças metálicas",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,96m",
+      "profundidade": "0,39m",
+      "largura": "1,61m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Supremo/Cp ripado freijó",
+        "codigo": "63131",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "63132",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p139_0_xref2563.png",
+      "images/kits/p139_1_xref2567.png",
+      "images/kits/p139_2_xref2565.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 140,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "FLORA 5 PORTAS",
+    "diferenciais": [
+      "Dobradiças slowmotion",
+      "Puxadores alumínio",
+      "Nichos decorativos",
+      "Pés reguláveis",
+      "Amplo espaço interno"
+    ],
+    "dimensoes": {
+      "altura": "2,07m",
+      "profundidade": "0,39m",
+      "largura": "1,44m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Soft",
+        "codigo": "64066",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Caramelo",
+        "codigo": "64067",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p140_0_xref2597.png",
+      "images/kits/p140_1_xref2591.png",
+      "images/kits/p140_2_xref2593.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 141,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Havaí",
+    "diferenciais": [
+      "Pés em PVC com regulagem",
+      "Puxadores em MDF revestido",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,95m",
+      "profundidade": "0,40m",
+      "largura": "1,35m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63241",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Grafite",
+        "codigo": "63242",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p141_0_xref2607.png",
+      "images/kits/p141_1_xref2611.png",
+      "images/kits/p141_2_xref2609.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 142,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Golden 8portas",
+    "diferenciais": [
+      "Portas com vidro temperado",
+      "Pintura UV",
+      "Puxadores em ABS"
+    ],
+    "dimensoes": {
+      "altura": "1,73m",
+      "profundidade": "0,36m",
+      "largura": "1,21m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Supremo/Cp ripado freijó",
+        "codigo": "63122",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "63121",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p142_0_xref2621.png",
+      "images/kits/p142_1_xref2627.png",
+      "images/kits/p142_2_xref2625.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 143,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Berlim",
+    "diferenciais": [
+      "Puxadores de plástico",
+      "Dobradiças metálicas",
+      "Pintura UV",
+      "Pés em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,84m",
+      "profundidade": "0,38m",
+      "largura": "1,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "64013",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Offwhite",
+        "codigo": "63388",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p143_0_xref2637.png",
+      "images/kits/p143_1_xref2638.png",
+      "images/kits/p143_2_xref2640.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 144,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "CEARÁ 5 PORTAS",
+    "diferenciais": [
+      "Amplo espaço interno",
+      "Pés reguláveis",
+      "Corrediças metálicas",
+      "Puxadores em PVC",
+      "Correderas metálicas"
+    ],
+    "dimensoes": {
+      "altura": "1,70m",
+      "profundidade": "0,36m",
+      "largura": "1,25m"
+    },
+    "variantes": [
+      {
+        "nome": "Nogueira/Offwhite",
+        "codigo": "64098",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira + 3D Nogueira/Offwhite",
+        "codigo": "64099",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p144_0_xref2651.png",
+      "images/kits/p144_1_xref2648.png",
+      "images/kits/p144_2_xref2650.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 145,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "3308",
+    "diferenciais": [
+      "Pés em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,68m",
+      "profundidade": "0,42m",
+      "largura": "1,21m"
+    },
+    "variantes": [
+      {
+        "nome": "Atacama/Offwhite",
+        "codigo": "62546",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62547",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p145_0_xref2663.png",
+      "images/kits/p145_1_xref2665.png",
+      "images/kits/p145_2_xref2661.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 146,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "LIV 5 PORTAS",
+    "diferenciais": [
+      "Puxadores orgânicos",
+      "Corrediças telescópicas",
+      "Pés reguláveis",
+      "Gaveta com amplo espaço"
+    ],
+    "dimensoes": {
+      "altura": "1,86m",
+      "profundidade": "0,39m",
+      "largura": "1,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "64065",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Soft",
+        "codigo": "64063",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Caramelo",
+        "codigo": "64064",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p146_0_xref2673.png",
+      "images/kits/p146_1_xref2677.png",
+      "images/kits/p146_2_xref2675.png",
+      "images/kits/p146_3_xref2679.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 147,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Golden 6portas",
+    "diferenciais": [
+      "Pintura UV",
+      "Pés em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,74m",
+      "profundidade": "0,36m",
+      "largura": "0,91m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "63119",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Supremo/Cp ripado freijó",
+        "codigo": "63120",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p147_0_xref2689.png",
+      "images/kits/p147_1_xref2691.png",
+      "images/kits/p147_2_xref2695.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 148,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "3306",
+    "diferenciais": [
+      "Pés em PVC",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,68m",
+      "profundidade": "0,38m",
+      "largura": "0,91m"
+    },
+    "variantes": [
+      {
+        "nome": "Atacama/Offwhite",
+        "codigo": "62548",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p148_0_xref2725.png",
+      "images/kits/p148_1_xref2727.png",
+      "images/kits/p148_2_xref2729.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 149,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "CEARÁ 4 PORTAS",
+    "diferenciais": [
+      "Amplo espaço interno",
+      "Pés reguláveis",
+      "Corrediças metálicas",
+      "Puxadores em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,70m",
+      "profundidade": "0,36m",
+      "largura": "0,91m"
+    },
+    "variantes": [
+      {
+        "nome": "Nogueira/Offwhite",
+        "codigo": "64100",
+        "imagem": null
+      },
+      {
+        "nome": "Atacama/Grafite",
+        "codigo": "62549",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira +3D Nogueira/Offwhite",
+        "codigo": "64101",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p149_0_xref2739.png",
+      "images/kits/p149_1_xref2737.png",
+      "images/kits/p149_2_xref2738.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 150,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "ZEN 3 PORTAS",
+    "diferenciais": [
+      "Puxadores orgânicos",
+      "Corrediças telescópicas",
+      "Pés reguláveis",
+      "Gaveta com amplo espaço"
+    ],
+    "dimensoes": {
+      "altura": "1,86m",
+      "profundidade": "0,39m",
+      "largura": "0,90m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Caramelo",
+        "codigo": "64061",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Gris",
+        "codigo": "64062",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Soft",
+        "codigo": "64060",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p150_0_xref2747.png",
+      "images/kits/p150_1_xref2749.png",
+      "images/kits/p150_2_xref2753.png",
+      "images/kits/p150_3_xref2751.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 151,
+    "categoria_slug": "kits",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "KIT",
+    "nome": "Balli",
+    "diferenciais": [
+      "Pintura UV",
+      "Pés em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,72m",
+      "profundidade": "0,37m",
+      "largura": "0,62m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62354",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63217",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Grafite",
+        "codigo": "63015",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/kits/p151_0_xref2767.png",
+      "images/kits/p151_1_xref2769.png",
+      "images/kits/p151_2_xref2765.png",
+      "images/kits/p151_3_xref2763.png"
+    ],
+    "extraction_warnings": []
+  }
+]

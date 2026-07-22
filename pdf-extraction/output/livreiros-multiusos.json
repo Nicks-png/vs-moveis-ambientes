@@ -1,0 +1,468 @@
+[
+  {
+    "source_pdf_page": 260,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "UTILIDADES E DECORAÇÕES",
+    "nome": "ESTHELA 2 EM 1 ESTHELA 2 EM 1",
+    "diferenciais": [
+      "Produto em MDF/MDP",
+      "Base giratória 360º para melhor aproveitamento do espaço",
+      "Espelho inteiriço na face frontal",
+      "06 nichos",
+      "02 prateleiras com altura regulável",
+      "04 ganchos laterais"
+    ],
+    "dimensoes": {
+      "altura": "1,87m",
+      "profundidade": "0,60m",
+      "largura": "0,60m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "64129",
+        "imagem": null
+      },
+      {
+        "nome": "Amêndoa Clean",
+        "codigo": "64128",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p260_0_xref4200.png",
+      "images/livreiros-multiusos/p260_1_xref4198.png",
+      "images/livreiros-multiusos/p260_2_xref4192.png",
+      "images/livreiros-multiusos/p260_3_xref4196.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 261,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "4050 C/CHAVE",
+    "diferenciais": [
+      "Puxadores em MDF",
+      "Estrutura de 15mm",
+      "5 Prateleiras internas",
+      "Pés na cor do corpo"
+    ],
+    "dimensoes": {
+      "altura": "2,11m",
+      "profundidade": "0,37m",
+      "largura": "0,68m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "64326",
+        "imagem": null
+      },
+      {
+        "nome": "Preto",
+        "codigo": "64328",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "64327",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó",
+        "codigo": "64325",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p261_0_xref4214.png",
+      "images/livreiros-multiusos/p261_1_xref4218.png",
+      "images/livreiros-multiusos/p261_2_xref4216.png",
+      "images/livreiros-multiusos/p261_3_xref4212.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 263,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Rio C/Chave",
+    "diferenciais": [
+      "01 porta com chave inclusa",
+      "Com Pés inclusos",
+      "04 Prateleiras internas para te ajudar na organização"
+    ],
+    "dimensoes": {
+      "altura": "1,80m",
+      "profundidade": "0,35m",
+      "largura": "0,63m"
+    },
+    "variantes": [
+      {
+        "nome": "Preto",
+        "codigo": "62757",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62463",
+        "imagem": null
+      },
+      {
+        "nome": "Cinamomo/Offwhite",
+        "codigo": "63847",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p263_0_xref4250.png",
+      "images/livreiros-multiusos/p263_1_xref4254.png",
+      "images/livreiros-multiusos/p263_2_xref4252.png",
+      "images/livreiros-multiusos/p263_3_xref4256.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 264,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Londres c/chave",
+    "diferenciais": [
+      "Acabamento interno e externo com pintura UV",
+      "Dobradiças metálicas de pressão 26 mm",
+      "Com chave | Puxadores em ABS",
+      "Pés em PVC na cor cinza"
+    ],
+    "dimensoes": {
+      "altura": "1,87m",
+      "profundidade": "0,37m",
+      "largura": "0,61m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "63828",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63833",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó",
+        "codigo": "63829",
+        "imagem": null
+      },
+      {
+        "nome": "Preto",
+        "codigo": "63830",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p264_0_xref4266.png",
+      "images/livreiros-multiusos/p264_1_xref4268.png",
+      "images/livreiros-multiusos/p264_2_xref4270.png",
+      "images/livreiros-multiusos/p264_3_xref4264.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 265,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Uruguay",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Dobradiças metálicas",
+      "*imagem dupla ilustrativa"
+    ],
+    "dimensoes": {
+      "altura": "1,83m",
+      "profundidade": "0,32m",
+      "largura": "0,62m"
+    },
+    "variantes": [
+      {
+        "nome": "Nogueira/Offwhite",
+        "codigo": "64026",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63611",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira",
+        "codigo": "64037",
+        "imagem": null
+      },
+      {
+        "nome": "Acácia/Reflecta",
+        "codigo": "63775",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p265_0_xref4283.png",
+      "images/livreiros-multiusos/p265_1_xref4284.png",
+      "images/livreiros-multiusos/p265_2_xref4280.png",
+      "images/livreiros-multiusos/p265_3_xref4281.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 266,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Fit",
+    "diferenciais": [
+      "Pés em PVC",
+      "Puxadores em PVC",
+      "Acabamento em brilho",
+      "Amplas prateleiras"
+    ],
+    "dimensoes": {
+      "altura": "1,65m",
+      "profundidade": "0,31m",
+      "largura": "0,60m"
+    },
+    "variantes": [
+      {
+        "nome": "Jequitibá/Offwhite",
+        "codigo": "63179",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63552",
+        "imagem": null
+      },
+      {
+        "nome": "Jequitibá",
+        "codigo": "63178",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p266_0_xref4297.png",
+      "images/livreiros-multiusos/p266_1_xref4299.png",
+      "images/livreiros-multiusos/p266_2_xref4295.png",
+      "images/livreiros-multiusos/p266_3_xref4301.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 267,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "LIVREIRO",
+    "nome": "Sapiranga",
+    "diferenciais": [
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,77m",
+      "profundidade": "0,34m",
+      "largura": "0,57m"
+    },
+    "variantes": [
+      {
+        "nome": "Amarelo",
+        "codigo": "62914",
+        "imagem": null
+      },
+      {
+        "nome": "Off White",
+        "codigo": "62915",
+        "imagem": null
+      },
+      {
+        "nome": "Acácia",
+        "codigo": "63774",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62912",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p267_0_xref4309.png",
+      "images/livreiros-multiusos/p267_1_xref4315.png",
+      "images/livreiros-multiusos/p267_2_xref4313.png",
+      "images/livreiros-multiusos/p267_3_xref4311.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 268,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Bahamas",
+    "diferenciais": [
+      "Pintura UV",
+      "04 Prateleiras"
+    ],
+    "dimensoes": {
+      "altura": "1,70m",
+      "profundidade": "0,32m",
+      "largura": "0,55m"
+    },
+    "variantes": [
+      {
+        "nome": "Acácia/Reflecta",
+        "codigo": "63769",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira",
+        "codigo": "64036",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63614",
+        "imagem": null
+      },
+      {
+        "nome": "Canelato/Offwhite",
+        "codigo": "63613",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p268_0_xref4325.png",
+      "images/livreiros-multiusos/p268_1_xref4326.png",
+      "images/livreiros-multiusos/p268_2_xref4327.png",
+      "images/livreiros-multiusos/p268_3_xref4324.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 269,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "SAPATEIRA",
+    "nome": "Alaska New",
+    "diferenciais": [
+      "Espaço para botas e bolsas",
+      "Pés Inclusos",
+      "Fácil montagem",
+      "Puxadores em MDF"
+    ],
+    "dimensoes": {
+      "altura": "1,15m",
+      "profundidade": "0,36m",
+      "largura": "0,63m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "31565",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63020",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p269_0_xref4338.png",
+      "images/livreiros-multiusos/p269_1_xref4340.png",
+      "images/livreiros-multiusos/p269_2_xref4342.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 270,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Smart",
+    "diferenciais": [
+      "Possui 4 nichos internos",
+      "Possui pintura UV com acabamento em verniz brilho",
+      "Pés em PVC"
+    ],
+    "dimensoes": {
+      "altura": "1,18m",
+      "profundidade": "0,36m",
+      "largura": "0,64m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "63371",
+        "imagem": null
+      },
+      {
+        "nome": "Preto",
+        "codigo": "63370",
+        "imagem": null
+      },
+      {
+        "nome": "Jequitibá/Offwhite",
+        "codigo": "63373",
+        "imagem": null
+      },
+      {
+        "nome": "Jequitibá",
+        "codigo": "63372",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p270_0_xref4354.png",
+      "images/livreiros-multiusos/p270_1_xref4358.png",
+      "images/livreiros-multiusos/p270_2_xref4356.png",
+      "images/livreiros-multiusos/p270_3_xref4352.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 271,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "Sof ia",
+    "diferenciais": [
+      "Possui 4 prateleiras internas",
+      "Pintura UV acabamento verniz brilho"
+    ],
+    "dimensoes": {
+      "altura": "1,65m",
+      "profundidade": "0,35m",
+      "largura": "0,39m"
+    },
+    "variantes": [
+      {
+        "nome": "Jequitibá",
+        "codigo": "63369",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63368",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p271_0_xref4370.png",
+      "images/livreiros-multiusos/p271_1_xref4372.png"
+    ],
+    "extraction_warnings": []
+  }
+]

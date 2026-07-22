@@ -1,0 +1,248 @@
+[
+  {
+    "source_pdf_page": 58,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA",
+    "nome": "LIKE CASAL EXTENSÍVEL",
+    "diferenciais": [
+      "Produto em MDF/MDP",
+      "Ideal para colchões de 1,38m e 1,58m",
+      "Painel ripado",
+      "Pés palito em madeira",
+      "02 mesas de cabeceira acopladas",
+      "02 gavetas e 02 nichos",
+      "Gavetas com corrediças telescópicas"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "1,11m",
+        "0,42m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Amêndoa Clean",
+        "codigo": "64124",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p58_0_xref1332.png",
+      "images/cabeceiras/p58_1_xref1336.png",
+      "images/cabeceiras/p58_2_xref1334.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 59,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA",
+    "nome": "LUCIUS CASAL EXTENSÍVEL",
+    "diferenciais": [
+      "Extensível - pode ser ajustada para atender as medidas casal, queen ou king.",
+      "Acompanha mesas de cabeceira com gaveta e nicho",
+      "Sistema de impressão com secagem UV em linha",
+      "Aplique ripado em MDF"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "1,18m",
+        "0,44m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Sued",
+        "codigo": "64108",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p59_0_xref1354.png",
+      "images/cabeceiras/p59_1_xref1348.png",
+      "images/cabeceiras/p59_2_xref1356.png",
+      "images/cabeceiras/p59_3_xref1352.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 60,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA EXTENSÍVEL",
+    "nome": "Olinda",
+    "diferenciais": [
+      "Cabeceira extensiva para camas de 1,38, 1,58 e 1,93",
+      "Painel central com acabamento ripado",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "1,09m",
+        "0,35m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo",
+        "codigo": "63436",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p60_0_xref1366.png",
+      "images/cabeceiras/p60_1_xref1368.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 61,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA",
+    "nome": "Berlim",
+    "diferenciais": [
+      "Madeira eucalipto de reflorestamento",
+      "Tecido veludo",
+      "Estrutura em MDF e MDP",
+      "Pés de madeira de Pinus",
+      "Espuma de poliuretano"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Casal: Grafite",
+        "codigo": "62835",
+        "imagem": null
+      },
+      {
+        "nome": "Queen: Grafite",
+        "codigo": "62838",
+        "imagem": null
+      },
+      {
+        "nome": "Queen: Preto",
+        "codigo": "62840",
+        "imagem": null
+      },
+      {
+        "nome": "Queen: Mascavo",
+        "codigo": "62839",
+        "imagem": null
+      },
+      {
+        "nome": "Casal: Mascavo",
+        "codigo": "62836",
+        "imagem": null
+      },
+      {
+        "nome": "Casal: Preto",
+        "codigo": "62837",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p61_0_xref1376.png",
+      "images/cabeceiras/p61_1_xref1380.png",
+      "images/cabeceiras/p61_2_xref1378.png",
+      "images/cabeceiras/p61_3_xref1382.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 62,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA",
+    "nome": "Miami",
+    "diferenciais": [
+      "Madeira eucalipto de reflorestamento;",
+      "Tecido veludo",
+      "Pés de madeira de Pinus",
+      "Espuma de poliuretano"
+    ],
+    "dimensoes": {
+      "altura": "1,26m",
+      "profundidade": "0,11m",
+      "largura": "1,40m"
+    },
+    "variantes": [
+      {
+        "nome": "Casal: Chocolate",
+        "codigo": "62831",
+        "imagem": null
+      },
+      {
+        "nome": "Casal: Mascavo",
+        "codigo": "62832",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p62_0_xref1390.png",
+      "images/cabeceiras/p62_1_xref1392.png",
+      "images/cabeceiras/p62_2_xref1394.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 63,
+    "categoria_slug": "cabeceiras",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CABECEIRA",
+    "nome": "Hanover",
+    "diferenciais": [
+      "Madeira eucalipto de reflorestamento",
+      "Tecido veludo",
+      "Pés de madeira de Pinus",
+      "Espuma de poliuretano"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Queen: Mascavo",
+        "codigo": "62828",
+        "imagem": null
+      },
+      {
+        "nome": "Casal: Mascavo",
+        "codigo": "62826",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro: Mascavo",
+        "codigo": "62824",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro: Chocolate",
+        "codigo": "62823",
+        "imagem": null
+      },
+      {
+        "nome": "Casal: Chocolate",
+        "codigo": "62825",
+        "imagem": null
+      },
+      {
+        "nome": "Queen: Chocolate",
+        "codigo": "62827",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cabeceiras/p63_0_xref1402.png",
+      "images/cabeceiras/p63_1_xref1404.png",
+      "images/cabeceiras/p63_2_xref1406.png"
+    ],
+    "extraction_warnings": []
+  }
+]

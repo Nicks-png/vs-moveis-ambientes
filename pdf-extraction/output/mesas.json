@@ -1,0 +1,752 @@
+[
+  {
+    "source_pdf_page": 163,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "ÁGATA 1,60X0,90 C/6 CADEIRAS MALIBU",
+    "diferenciais": [
+      "Mesa com pintura Eletrostática, Metalon 40x40 com sapata oitavada regulável",
+      "Tampo BP encabeçado 3cm",
+      "Cadeira com pintura Eletrostática, tinta em pó poliéster, 7/8', suportando 130KG"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Base Ágata - Preto fosco",
+        "codigo": "64285",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo BP amadeirado 1,60",
+        "codigo": "64288",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Malibu - Preto fosco",
+        "codigo": "64289",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p163_0_xref2945.png",
+      "images/mesas/p163_1_xref2947.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 164,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "ÁGATA 1,20x0,90 C/4 CADEIRAS MALIBU",
+    "diferenciais": [
+      "Mesa com pintura Eletrostática, Metalon 40x40 com sapata oitavada regulável",
+      "Tampo BP encabeçado 3cm",
+      "Cadeira com pintura Eletrostática, tinta em pó poliéster, 7/8', suportando 130KG"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Base Ágata - Preto fosco",
+        "codigo": "64285",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo BP amadeirado 1,20",
+        "codigo": "64287",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Malibu - Preto fosco",
+        "codigo": "64289",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p164_0_xref2955.png",
+      "images/mesas/p164_1_xref2957.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 165,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "ÔMEGA 90X90 REDONDA C/4 CADEIRAS MALIBU",
+    "diferenciais": [
+      "Mesa com pintura eletrostática, tubo 5/8",
+      "Tampo BP redondo",
+      "Cadeira com pintura Eletrostática, tinta em pó poliéster, Tubo 7/8, ponteira 7/8 interna,",
+      "suportando 130KG"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Base Ômega 90x90 - Preto",
+        "codigo": "64290",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo BP amadeirado 90x90",
+        "codigo": "64291",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Malibu - Preto fosco",
+        "codigo": "64289",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p165_0_xref2965.png",
+      "images/mesas/p165_1_xref2967.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 166,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "VERSALHES 90X90 C/4 CADEIRAS BELA",
+    "diferenciais": [
+      "Tampo em MDF 25mm, suportando 50KG",
+      "Cadeira em MDP 35mm, pés MDF 18mm, espuma D26, suportando 90KG",
+      "Pintura UV semi brilho, cadeira revestida em tecido linho"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64331",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p166_0_xref2975.png",
+      "images/mesas/p166_1_xref2979.png",
+      "images/mesas/p166_2_xref2977.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 167,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "HAVANA 1,20X0,80 C/4 CADEIRAS BELA",
+    "diferenciais": [
+      "Mesa MDF 18mm, suportando 50KG",
+      "Cadeira em MDP 35mm, pés em MDF 18,25mm, espuma D26 no assento, suportando 90KG",
+      "Pintura UV semi brilho, cadeira revestida em tecido linho"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64332",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p167_0_xref2987.png",
+      "images/mesas/p167_1_xref2991.png",
+      "images/mesas/p167_2_xref2989.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 168,
+    "categoria_slug": "mesas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COZINHA",
+    "nome": "Atlanta 1.08 4 cadeiras Atlanta 1.50 6 cadeiras",
+    "diferenciais": [
+      "Mesa : Sua estrutura em MDP/MDF15 e seu tampo em MDF 15mm",
+      "Suporta até 40 kg distribuidos",
+      "Cadeira suporta até 120kg"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63491",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63492",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p168_0_xref3001.png",
+      "images/mesas/p168_1_xref2999.png",
+      "images/mesas/p168_2_xref3005.png",
+      "images/mesas/p168_3_xref3009.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 169,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Alice Redonda 4 cadeiras",
+    "diferenciais": [
+      "Mesa : Sua estrutura em MDP/MDF15 e seu tampo em MDF 15mm",
+      "Suporta até 40 kg distribuidos",
+      "Cadeira: produzida em 100% MDF 15/18 e 22mm, revestida de pintura UV",
+      "PU esmalte, Suporta até 120kg."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63490",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p169_0_xref3017.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 170,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Carla 1.08 4 cadeiras",
+    "diferenciais": [
+      "Mesa : Sua estrutura em MDP/MDF15 e seu tampo em MDF 15mm",
+      "Suporta até 40 kg distribuidos",
+      "Cadeira: produzida em 100% MDF 15/18 e 22mm, revestida de pintura UV",
+      "PU esmalte, Suporta até 120kg."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63489",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p170_0_xref3033.png",
+      "images/mesas/p170_1_xref3037.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 171,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "JASMIN 1,40X0,75 C/6 CADEIRAS PARATY",
+    "diferenciais": [
+      "Cor do produto - prata martelado",
+      "Mesa com pintura eletrostática, tubo 1\"7/8, tubo 7/8, barra chata 1\"x1/8, ferro liso 4mm",
+      "Cadeira com Pintura Eletrostática, tinta em pó poliéster, Tubo 1\", encosto aramado, ponteira 1\" interna, suportando",
+      "100KG, tecido corino riscado branco"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Base Jasmin 1,40 - Prata",
+        "codigo": "64293",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo 1,40 granito ocre",
+        "codigo": "64295",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Paraty - Prata",
+        "codigo": "64296",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p171_0_xref3045.png",
+      "images/mesas/p171_1_xref3047.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 172,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "JASMIN 1,20X0,75 C/4 CADEIRAS PARATY",
+    "diferenciais": [
+      "Cor do produto - prata martelado",
+      "Mesa com pintura eletrostática, tubo 1\"7/8, tubo 7/8, barra chata 1\"x1/8, ferro liso 4mm",
+      "Cadeira com Pintura Eletrostática, tinta em pó poliéster, Tubo 1\", encosto aramado, ponteira 1\" interna, suportando",
+      "100KG, tecido corino riscado branco"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Base Jasmin 1,20 - Prata",
+        "codigo": "64292",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo 1,20 granito ocre",
+        "codigo": "64294",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Paraty - Prata",
+        "codigo": "64296",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p172_0_xref3055.png",
+      "images/mesas/p172_1_xref3057.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 173,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Mesa Nova York 1,36 c/4 cadeiras Nova York",
+    "diferenciais": [
+      "Mesa: Estrutura em MDP/MDF | Revestimento: Pintura UV",
+      "Tipo de tampo – Fixo MDF com vidro 4 mm colado",
+      "Cadeira: Estrutura: MDF/ MDP | Revestimento: Tecido Veloplus",
+      "Material dos pés - MDF 25 mm",
+      "Acabamento: Impressão Ultravioleta (UV) Suporta até 110kg."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Mesa: Cinamomo/Branco",
+        "codigo": "63822",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira: Cinamomo/Bege",
+        "codigo": "63664",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p173_0_xref3065.png",
+      "images/mesas/p173_1_xref3067.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 174,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Dubai 1.36 c/ 4 cadeiras Nova York",
+    "diferenciais": [
+      "Mesa: Estrutura em MDP/MDF e seu tampo em MDF 27mm",
+      "Suporta até 40 kg distribuidos",
+      "Cadeira: produzida em 100% MDF 15/18 e 25mm",
+      "Revestida de pintura UV, nos pés traseiros vai com borda em PU esmalte, nas demais peças em",
+      "fita de borda em melamina, parafusos fixer próprios para cadeiras",
+      "Suporta até 120kg."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Mesa: Cinamomo/Offwhite",
+        "codigo": "63662",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira: Cinamomo/Bege",
+        "codigo": "63664",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p174_0_xref3075.png",
+      "images/mesas/p174_1_xref3077.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 175,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Miami 1.20 c/ 4 cadeiras Trento",
+    "diferenciais": [
+      "Mesa: Estrutura em MDP/MDF e seu tampo em MDF 27mm",
+      "Suporta até 40 kg distribuidos",
+      "Cadeira: Estrutura: MDF/ MDP | Revestimento: Tecido Linho",
+      "Material dos pés - MDF 18 mm",
+      "Acabamento: Impressão Ultravioleta (UV) Suporta até 110kg."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Mesa: Cinamomo/Offwhite",
+        "codigo": "63663",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira: Cinamomo/Tecido neblina linho",
+        "codigo": "63825",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p175_0_xref3085.png",
+      "images/mesas/p175_1_xref3087.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 177,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA MONTREAL 1,70 C/6 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa Montreal",
+      "Base MDF",
+      "Tampo copo MDF 25mm com tampo de vidro",
+      "Vidro serigrafado 4mm",
+      "Medidas: A: 0,86m L: 1,70m P: 0,90m",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Montreal 1,70 - Cinamomo/Offwhite",
+        "codigo": "64337",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p177_0_xref3109.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 178,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA MONTREAL 1,70 C/6 CADEIRAS DUBAi",
+    "diferenciais": [
+      "Mesa Montreal",
+      "Base MDF",
+      "Tampo copo MDF 25mm com vidro",
+      "Tampo de vidro serigrafado 4mm",
+      "Medidas: A: 0,86m L: 1,70m P: 0,90m",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai - Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Montreal 1,70 - Cinamomo/Offwhite",
+        "codigo": "64337",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p178_0_xref3117.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 179,
+    "categoria_slug": "mesas",
+    "ambiente_label": "DIFERENCIAIS",
+    "categoria_label": null,
+    "nome": "MESA MONTREAL 1,80 C/6 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa Montreal",
+      "Base MDF",
+      "Tampo copo MDF 25mm",
+      "Medidas: A: 0,86m L: 1,80m P: 0,90m",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Montreal 1,80 - Cinamomo",
+        "codigo": "64338",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p179_0_xref3125.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 180,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA MONTREAL 1,80 C/6 CADEIRAS DUBAi",
+    "diferenciais": [
+      "Mesa Montreal",
+      "Base MDF",
+      "Tampo copo MDF 25mm",
+      "Medidas: A: 0,86m L: 1,80m P: 0,90m",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Montreal 1,80 - Cinamomo",
+        "codigo": "64338",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p180_0_xref3133.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 181,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "NEVADA 1,20 C/4 CADEIRAS DUBAI",
+    "diferenciais": [
+      "Mesa Nevada",
+      "MDF 15MM/18mm",
+      "Tampo copo mdf 25mm/ tampo vidro serigrafado 4mm",
+      "Medidas: A: 0,86m L: 1,20m P: 0,90m",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Nevada - Cinamomo/Offwhite",
+        "codigo": "64340",
+        "imagem": null
+      },
+      {
+        "nome": "Cadeira Dubai - Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Nevada 1,20 - Cinamomo/Offwhite",
+        "codigo": "64340",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p181_0_xref3141.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 183,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA Dubai 1,00 C/4 CADEIRAS dubai",
+    "diferenciais": [
+      "Mesa Dubai",
+      "Base em MDF 35mm",
+      "Tampo redondo MDF 25mm com tampo de vidro",
+      "Vidro serigrafado 4mm",
+      "Medidas: A: 0,86m L: 1,00m P: 1,00",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Dubai - Cinamomo/Offwhite",
+        "codigo": "64339",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p183_0_xref3157.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 184,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA dubai 1,00 C/4 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa Dubai",
+      "Base em MDF 35mm",
+      "Tampo redondo MDF 25mm com tampo de vidro",
+      "Vidro serigrafado 4mm",
+      "Medidas: A: 0,86m L: 1,00m P: 1,00",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Dubai - Cinamomo/Offwhite",
+        "codigo": "64339",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p184_0_xref3165.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 186,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA LONDRINA 1,20 C/4 CADEIRAS DUBAI",
+    "diferenciais": [
+      "Mesa londrina",
+      "100% MDF",
+      "Tampo com vidro temperado 4 mm na cor Offwhite",
+      "Canto copo",
+      "Medidas: A: 0,80m L: 1,20m P: 0,80m",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai - Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Londrina 1,20 - Naturale/Offwhite",
+        "codigo": "64104",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p186_0_xref3183.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 187,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA LONDRINA 1,20 C/4 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa londrina",
+      "100% MDF",
+      "Tampo com vidro temperado 4 mm na cor Offwhite",
+      "Canto copo",
+      "Medidas: A: 0,80m L: 1,20m P: 0,80m",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Londrina 1,20 - Naturale/Offwhite",
+        "codigo": "64104",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p187_0_xref3191.png"
+    ],
+    "extraction_warnings": []
+  }
+]

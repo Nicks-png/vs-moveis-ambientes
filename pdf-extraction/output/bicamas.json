@@ -1,0 +1,38 @@
+[
+  {
+    "source_pdf_page": 87,
+    "categoria_slug": "bicamas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "SOFÁ CAMA",
+    "nome": "Fanny",
+    "diferenciais": [
+      "Para colchão de 0,78m",
+      "Produto em MDF/MDP com acabamento em pintura UV",
+      "Indica-se colchão de altura 14cm para a cama auxiliar",
+      "Cama auxiliar inclusa"
+    ],
+    "dimensoes": {
+      "altura": "0,70m",
+      "profundidade": "0,86m",
+      "largura": "1,93m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo",
+        "codigo": "63487",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "63486",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/bicamas/p87_0_xref1778.png",
+      "images/bicamas/p87_1_xref1780.png",
+      "images/bicamas/p87_2_xref1782.png"
+    ],
+    "extraction_warnings": []
+  }
+]

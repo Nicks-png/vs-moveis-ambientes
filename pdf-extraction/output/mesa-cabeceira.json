@@ -1,0 +1,76 @@
+[
+  {
+    "source_pdf_page": 77,
+    "categoria_slug": "mesa-cabeceira",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "MESA DE CABECEIRA",
+    "nome": "Aroma 1 gaveta",
+    "diferenciais": [
+      "Produzido em MDP",
+      "Pintura em UV",
+      "Pés em madeira"
+    ],
+    "dimensoes": {
+      "altura": "0,64m",
+      "profundidade": "0,36m",
+      "largura": "0,41m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63215",
+        "imagem": null
+      },
+      {
+        "nome": "Preto",
+        "codigo": "63353",
+        "imagem": null
+      },
+      {
+        "nome": "Branco brilho",
+        "codigo": "63214",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesa-cabeceira/p77_0_xref1653.png",
+      "images/mesa-cabeceira/p77_1_xref1651.png",
+      "images/mesa-cabeceira/p77_2_xref1649.png",
+      "images/mesa-cabeceira/p77_3_xref1647.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 78,
+    "categoria_slug": "mesa-cabeceira",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "MESA DE CABECEIRA",
+    "nome": "LIGHT 0238",
+    "diferenciais": [
+      "Puxadores em EPS"
+    ],
+    "dimensoes": {
+      "altura": "0,55m",
+      "profundidade": "0,38m",
+      "largura": "0,38m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "64045",
+        "imagem": null
+      },
+      {
+        "nome": "Nogueira",
+        "codigo": "64046",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesa-cabeceira/p78_0_xref1661.png",
+      "images/mesa-cabeceira/p78_1_xref1667.png",
+      "images/mesa-cabeceira/p78_2_xref1665.png"
+    ],
+    "extraction_warnings": []
+  }
+]

@@ -1,0 +1,738 @@
+[
+  {
+    "source_pdf_page": 117,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "VITRA",
+    "diferenciais": [
+      "Caixa em MDP UV Touch",
+      "Abertura total das gavetas com corrediças telescópicas.",
+      "Puxadores Florença alumínio na cor Conhaque.",
+      "Dobradiças metálicas reforçadas de 35mm Slowmotion",
+      "Cristaleiras com vidro Reflecta Bronze.",
+      "Pés PS na cor Champagne com regulagem de altura."
+    ],
+    "dimensoes": {
+      "altura": "2,30m",
+      "profundidade": "0,53m",
+      "largura": "4,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Balcão 0,80 - Mooca UV Fosco",
+        "codigo": "64200",
+        "imagem": null
+      },
+      {
+        "nome": "Cristaleira 0,70 - Mooca UV Fosco",
+        "codigo": "64204",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20 c/tampo - Mooca UV Fosco",
+        "codigo": "64198",
+        "imagem": null
+      },
+      {
+        "nome": "Armário de geladeira 0,80 - Mooca UV Fosco",
+        "codigo": "64201",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 0,80 - Mooca UV Fosco",
+        "codigo": "64199",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 1,20 c/nicho - Mooca UV Fosco",
+        "codigo": "64202",
+        "imagem": null
+      },
+      {
+        "nome": "Torre 0,70 c/nicho - Mooca UV Fosco",
+        "codigo": "64203",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p117_0_xref2209.png",
+      "images/cozinhas/p117_1_xref2211.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 118,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "DAMASCO",
+    "diferenciais": [
+      "Tampo 25mm",
+      "Corrediças Telescópicas",
+      "Dobradiças Slowmotionmotion",
+      "Pés com regulagem",
+      "Armário e cristaleira com LED",
+      "Puxadores metalizados",
+      "Módulos com moldura"
+    ],
+    "dimensoes": {
+      "altura": "2,27m",
+      "profundidade": "0,53m",
+      "largura": "3,40m"
+    },
+    "variantes": [
+      {
+        "nome": "Armário 1,20 c/LED - Camurça/Freijó",
+        "codigo": "64221",
+        "imagem": null
+      },
+      {
+        "nome": "Armário geladeira 0,80 - Camurça/Freijó",
+        "codigo": "64222",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 0,80 - Camurça/Freijó",
+        "codigo": "64224",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20 c/tampo - Camurça/Freijó",
+        "codigo": "64225",
+        "imagem": null
+      },
+      {
+        "nome": "Cristaleira 0,70 c/LED e vidro - Freijó",
+        "codigo": "64220",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro 2 fornos 0,70 - Camurça/Freijó",
+        "codigo": "64223",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p118_0_xref2221.png",
+      "images/cozinhas/p118_1_xref2225.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 119,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "COLORS",
+    "diferenciais": [
+      "Pés reguláveis",
+      "Porta de vidro com moldura MDF",
+      "Dobradiças com Slowmotion",
+      "Corrediças telescópicas"
+    ],
+    "dimensoes": {
+      "altura": "2,22m",
+      "profundidade": "0,52m",
+      "largura": "2,70m"
+    },
+    "variantes": [
+      {
+        "nome": "Armário 0,80 - Freijó",
+        "codigo": "64086",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 1,20 c/Vidro - Freijó",
+        "codigo": "64087",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 0,80 - Freijó/Pinole",
+        "codigo": "64084",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20 s/tampo - Freijó/Pinole",
+        "codigo": "64083",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro micro - Freijó/Pinole",
+        "codigo": "64081",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo MDF 1,20 - Freijó",
+        "codigo": "64085",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p119_0_xref2238.png",
+      "images/cozinhas/p119_1_xref2242.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 120,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "MODULADA",
+    "nome": "Confort",
+    "diferenciais": [
+      "Puxadores em perfil",
+      "Pistão à gás",
+      "Vidro",
+      "Pés com regulagem"
+    ],
+    "dimensoes": {
+      "altura": "2,16m",
+      "profundidade": "2,60m",
+      "largura": "0,47m"
+    },
+    "variantes": [
+      {
+        "nome": "Armário 120: Cinamomo/Grafite",
+        "codigo": "62716",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 080 geladeira: Cinamomo/Grafite",
+        "codigo": "62718",
+        "imagem": null
+      },
+      {
+        "nome": "Gabinete 120: Cinamomo/Grafite",
+        "codigo": "62720",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro 4 Gav: Cinamomo/Grafite",
+        "codigo": "62721",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62721",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62716",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62718",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62720",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p120_0_xref2260.png",
+      "images/cozinhas/p120_1_xref2264.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 121,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Evolution",
+    "diferenciais": [
+      "Pistão à gás",
+      "Pés com regulagem",
+      "Puxadores com ponteiros cromados"
+    ],
+    "dimensoes": {
+      "altura": "2,16m",
+      "profundidade": "2,60m",
+      "largura": "0,47m"
+    },
+    "variantes": [
+      {
+        "nome": "Código",
+        "codigo": "62735",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62741",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62739",
+        "imagem": null
+      },
+      {
+        "nome": "Código",
+        "codigo": "62737",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 120: Tannat/Legno Crema",
+        "codigo": "62735",
+        "imagem": null
+      },
+      {
+        "nome": "Armário 080 Geladeira: Tannat/Legno Crema",
+        "codigo": "62737",
+        "imagem": null
+      },
+      {
+        "nome": "Gabinete 120: Tannat/Legno crema",
+        "codigo": "62739",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro 1 porta 4 gavetas: Tannat/Legno Crema",
+        "codigo": "62741",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p121_0_xref2274.png",
+      "images/cozinhas/p121_1_xref2276.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 122,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "MODULADA",
+    "nome": "Favorita",
+    "diferenciais": [
+      "Gavetas com corrediças telescópicas | Portas com dobradiças de 35 mm",
+      "Estrutura em MDP 15 mm | Tampos dos balcões em MDP 25 mm",
+      "Sobre geladeira com pistão à gás | Armário aéreo com portas de vidro fumê"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Armário Aéreo Com Vidro 1,20m-Cinamomo/Preto - 63461 -Cinamomo",
+        "codigo": "63530",
+        "imagem": null
+      },
+      {
+        "nome": "Armário Sobre Geladeira 0,80m - Cinamomo/Preto- 63464 - Branco",
+        "codigo": "62495",
+        "imagem": null
+      },
+      {
+        "nome": "Armário Aéreo 0,59m - Cinamomo/Preto- 63460 - Branco",
+        "codigo": "62493",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão com tampo 0,59m - Cinamomo/Preto - 63465 - Branco",
+        "codigo": "62489",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão com tampo 1,20m - Cinamomo/Preto - 63466 -Branco",
+        "codigo": "62487",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro Micro - Cinamomo/Preto - 63462 -Branco",
+        "codigo": "62483",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p122_0_xref2288.png",
+      "images/cozinhas/p122_1_xref2290.png",
+      "images/cozinhas/p122_2_xref2292.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 123,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Luana",
+    "diferenciais": [
+      "Produzido em MDF 12 e 15mm",
+      "Amplo espaço interno",
+      "Acabamento em verniz alto brilho"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,16m",
+        "2,16m",
+        "0,48m",
+        "4,00m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Armário Aéreo 0,70m - Cinamomo/Branco",
+        "codigo": "63793",
+        "imagem": null
+      },
+      {
+        "nome": "Armário Aéreo 1,20m - Cinamomo/Branco",
+        "codigo": "63792",
+        "imagem": null
+      },
+      {
+        "nome": "Armário Sobre Geladeira 0,70m - Cinamomo/Branco",
+        "codigo": "63794",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão com tampo 0,70m - Cinamomo/Branco",
+        "codigo": "63795",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão com tampo 1,20m - Cinamomo/Branco",
+        "codigo": "63796",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro cristaleira - Cinamomo/Branco",
+        "codigo": "63790",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro torre quente - Cinamomo/Branco",
+        "codigo": "63791",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p123_0_xref2302.png",
+      "images/cozinhas/p123_1_xref2308.png",
+      "images/cozinhas/p123_2_xref2304.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 124,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Tunísia",
+    "diferenciais": [
+      "Frente em MDF 15mm",
+      "Estrutura 100% em MDP 15mm",
+      "Amplo espaço interno",
+      "Acabamento em verniz alto brilho",
+      "Pintura interna da cor do produto",
+      "Puxadores Retrô cor bronze",
+      "Pés reguláveis",
+      "Vidro reflecta",
+      "Tampo de 25mm opcional"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,13m",
+        "3,32m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Armário Aéreo 02 portas c/nicho",
+        "codigo": "64014",
+        "imagem": null
+      },
+      {
+        "nome": "Armário Geladeira",
+        "codigo": "64015",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 3 portas 2 gavetas",
+        "codigo": "64016",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro cristaleira vidro reflecta",
+        "codigo": "64017",
+        "imagem": null
+      },
+      {
+        "nome": "Paneleiro Micro",
+        "codigo": "64018",
+        "imagem": null
+      },
+      {
+        "nome": "Tampo para balcão",
+        "codigo": "63890",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p124_0_xref2319.png",
+      "images/cozinhas/p124_1_xref2320.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 125,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Toronto",
+    "diferenciais": [
+      "Puxador em ABS",
+      "Tampo de 15mm",
+      "Pés com regulagem",
+      "Corrediças telescópicas"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,17m",
+        "2,70m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Compacta 3 peças - Freijó/Offwhite",
+        "codigo": "64227",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20 - Freijó/Offwhite",
+        "codigo": "64229",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p125_0_xref2328.png",
+      "images/cozinhas/p125_1_xref2332.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 126,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COMPACTA",
+    "nome": "Aurora",
+    "diferenciais": [
+      "Estrutura em MDP",
+      "Corrediças metálicas",
+      "Puxadores de PVC"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Compacta: Atacama/Offwhite",
+        "codigo": "63543",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Atacama/Offwhite",
+        "codigo": "63545",
+        "imagem": null
+      },
+      {
+        "nome": "Compacta - Cinamomo/Grafite",
+        "codigo": "64011",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão - Cinamomo/Grafite",
+        "codigo": "64012",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p126_0_xref2342.png",
+      "images/cozinhas/p126_1_xref2343.png",
+      "images/cozinhas/p126_2_xref2344.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 127,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Zurique",
+    "diferenciais": [
+      "Gavetas amplas que ajudam a organizar utensilíos do dia a dia",
+      "Prateleiras internas para guardar panelas, pratos,copos",
+      "Robusta e com a durabilidade do MDP 15mm",
+      "Pintura UV touch",
+      "Fita de borda em melamina",
+      "Medida de balcão: A: 0,84m L: 1,20m P: 0,52m"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,05m",
+        "2,40m",
+        "0,39m",
+        "0,53m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Compacta: Freijó/Camurça",
+        "codigo": "63777",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Freijó/Camurça",
+        "codigo": "63778",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p127_0_xref2354.png",
+      "images/cozinhas/p127_1_xref2356.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 128,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COMPACTA",
+    "nome": "Versalhes",
+    "diferenciais": [
+      "Espaço para microondas",
+      "Vidros espelhados",
+      "Tampo em MDF",
+      "Pintura UV",
+      "Medida de balcão: A: 0,86m L: 1,20m P: 0,42m"
+    ],
+    "dimensoes": {
+      "altura": "1,93m",
+      "profundidade": "0,42m",
+      "largura": "2,50m"
+    },
+    "variantes": [
+      {
+        "nome": "Compacta: Freijó/Soft",
+        "codigo": "63788",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Freijó/Soft",
+        "codigo": "63789",
+        "imagem": null
+      },
+      {
+        "nome": "Compacta: Freijó/Gris",
+        "codigo": "62686",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão: Freijó/Gris",
+        "codigo": "62687",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p128_0_xref2366.png",
+      "images/cozinhas/p128_1_xref2370.png",
+      "images/cozinhas/p128_2_xref2368.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 129,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COMPACTA",
+    "nome": "SOUL",
+    "diferenciais": [
+      "Dobradiças Slowmotion",
+      "Puxadores em alumínio e pintura epoxi",
+      "Pés reguláveis",
+      "Amplo espaço interno",
+      "Acabamento com portas embutidas"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Compacta 3 peças - Freijó/Soft",
+        "codigo": "64075",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20c/tampo - Freijó/Soft",
+        "codigo": "64078",
+        "imagem": null
+      },
+      {
+        "nome": "Balcão 1,20c/tampo - Freijó/Caramelo",
+        "codigo": "64079",
+        "imagem": null
+      },
+      {
+        "nome": "Compacta 3 peças - Freijó/Caramelo",
+        "codigo": "64076",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p129_0_xref2380.png",
+      "images/cozinhas/p129_1_xref2382.png",
+      "images/cozinhas/p129_2_xref2378.png",
+      "images/cozinhas/p129_3_xref2386.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 130,
+    "categoria_slug": "cozinhas",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "COMPACTA",
+    "nome": "Belíssima",
+    "diferenciais": [
+      "Acabamento interno e externo em pintura UV",
+      "Puxadores em ABS",
+      "Cozinha suspensa"
+    ],
+    "dimensoes": {
+      "altura": "1,35m",
+      "profundidade": "0,35m",
+      "largura": "1,65m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62950",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63226",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Grafite",
+        "codigo": "63011",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cozinhas/p130_0_xref2394.png",
+      "images/cozinhas/p130_1_xref2396.png",
+      "images/cozinhas/p130_2_xref2398.png",
+      "images/cozinhas/p130_3_xref2400.png"
+    ],
+    "extraction_warnings": []
+  }
+]
