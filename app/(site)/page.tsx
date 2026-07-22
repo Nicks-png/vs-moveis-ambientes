@@ -4,11 +4,30 @@ import { Factory, MessageCircle, Search, Truck, MessagesSquare, Sparkles } from 
 import { getAmbientes, getProdutos } from "@/lib/queries";
 import { ProductCard } from "@/components/catalog/ProductCard";
 import { AmbienteCard } from "@/components/catalog/AmbienteCard";
+import { HeroVideo } from "@/components/layout/HeroVideo";
 import { Button } from "@/components/ui/button";
 
 const VALOR_ITEMS = [
   { icon: Factory, label: "Direto de fábrica, sem intermediário" },
   { icon: MessagesSquare, label: "Atendimento personalizado pelo WhatsApp" },
+];
+
+// Curadas à mão pro hero: fundo é uma foto real de ambiente aberto (não um
+// render de catálogo esticado) e a colagem mostra 2 ambientes internos
+// diferentes do que já aparece no fundo — ver [[project_vs_moveis_ambientes]].
+const HERO_BACKGROUND =
+  "https://mcajvtfifqoqpywrqzsn.supabase.co/storage/v1/object/public/produtos/utilidades/mesa-meet-redonda-c6-poltronas-diamond-p280/foto-0.png";
+const HERO_COLAGEM = [
+  {
+    nome: "Veneza",
+    imagem:
+      "https://mcajvtfifqoqpywrqzsn.supabase.co/storage/v1/object/public/produtos/sofas/veneza-p248/foto-0.png",
+  },
+  {
+    nome: "Fortaleza 4 Portas",
+    imagem:
+      "https://mcajvtfifqoqpywrqzsn.supabase.co/storage/v1/object/public/produtos/guarda-roupas/fortaleza-4-portas-p51/foto-0.png",
+  },
 ];
 
 const PASSOS = [
@@ -34,7 +53,6 @@ export default async function HomePage() {
 
   const destaques = produtos.filter((p) => p.destaque);
   const vitrine = (destaques.length > 0 ? destaques : produtos).slice(0, 4);
-  const colagem = vitrine.filter((p) => p.imagens?.[0]).slice(0, 2);
 
   // Se toda a vitrine vem da mesma categoria (catálogo ainda em montagem),
   // é mais honesto nomear a seção do que fingir uma curadoria variada que
@@ -44,6 +62,50 @@ export default async function HomePage() {
 
   return (
     <div>
+      <section id="hero" className="relative overflow-hidden text-white">
+        <HeroVideo src="/hero.mp4" poster={HERO_BACKGROUND} />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/10 to-black/20" />
+        <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center md:py-24">
+          <div className="drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">
+            <p className="text-sm font-semibold uppercase tracking-wide text-white/70">
+              VS Móveis & Ambientes
+            </p>
+            <h1 className="mt-3 max-w-md text-4xl font-extrabold tracking-tight sm:text-5xl">
+              Móveis pra cada ambiente da sua casa
+            </h1>
+            <p className="mt-4 max-w-md text-white/85">
+              Dormitório, sala, cozinha e muito mais — direto de fábrica, com atendimento
+              personalizado pra encontrar a peça certa pra você.
+            </p>
+            <Button asChild size="lg" variant="secondary" className="mt-6">
+              <Link href="/produtos">Ver catálogo completo</Link>
+            </Button>
+          </div>
+
+          <div className="relative mx-auto flex w-full max-w-sm items-center justify-center py-6">
+            {HERO_COLAGEM.map((item, i) => (
+              <div
+                key={item.imagem}
+                className="relative aspect-[4/5] w-48 shrink-0 overflow-hidden rounded-xl shadow-2xl ring-1 ring-white/15 sm:w-56"
+                style={{
+                  transform: i === 0 ? "rotate(-6deg) translateX(12px)" : "rotate(5deg) translateX(-12px)",
+                  zIndex: i,
+                }}
+              >
+                <Image
+                  src={item.imagem}
+                  alt={item.nome}
+                  fill
+                  priority={i === 0}
+                  className="object-cover"
+                  sizes="(max-width: 640px) 12rem, 14rem"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <div className="border-b bg-secondary/50">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-8 gap-y-2 px-4 py-3 text-sm font-medium">
           {VALOR_ITEMS.map(({ icon: Icon, label }) => (
@@ -60,52 +122,6 @@ export default async function HomePage() {
           )}
         </div>
       </div>
-
-      <section className="relative overflow-hidden bg-primary text-primary-foreground">
-        <div className="blob-accent -right-24 -top-24 h-80 w-80" />
-        <div className="blob-accent -bottom-32 left-1/3 h-72 w-72" />
-        <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center md:py-24">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-wide text-primary-foreground/70">
-              VS Móveis & Ambientes
-            </p>
-            <h1 className="mt-3 max-w-md text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Móveis pra cada ambiente da sua casa
-            </h1>
-            <p className="mt-4 max-w-md text-primary-foreground/80">
-              Dormitório, sala, cozinha e muito mais — direto de fábrica, com atendimento
-              personalizado pra encontrar a peça certa pra você.
-            </p>
-            <Button asChild size="lg" variant="secondary" className="mt-6">
-              <Link href="/produtos">Ver catálogo completo</Link>
-            </Button>
-          </div>
-
-          {colagem.length > 0 && (
-            <div className="relative mx-auto flex w-full max-w-sm items-center justify-center py-6">
-              {colagem.map((produto, i) => (
-                <div
-                  key={produto.id}
-                  className="relative aspect-[4/5] w-48 shrink-0 overflow-hidden rounded-xl border-4 border-background bg-background shadow-xl sm:w-56"
-                  style={{
-                    transform: i === 0 ? "rotate(-6deg) translateX(12px)" : "rotate(5deg) translateX(-12px)",
-                    zIndex: i,
-                  }}
-                >
-                  <Image
-                    src={produto.imagens[0]}
-                    alt={produto.nome}
-                    fill
-                    priority={i === 0}
-                    className="object-contain p-2"
-                    sizes="(max-width: 640px) 12rem, 14rem"
-                  />
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
 
       {ambientes.length > 0 && (
         <section className="bg-secondary/40">
