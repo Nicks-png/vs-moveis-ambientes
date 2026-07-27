@@ -31,6 +31,9 @@ from pathlib import Path
 
 import fitz
 
+from dimensoes import parse_dimensoes_fallback
+from classify import classify_page
+
 DEFAULT_PDF = r"F:\Cat_HIPER_2026_Interativo.pdf"
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_DIR = ROOT / "config"
@@ -111,13 +114,13 @@ def extract_dims_and_variantes(spans):
 def label_dimensions(dims):
     """Heurística: a medida isolada (cluster de y próprio) é a altura; entre as
     outras duas (mesmo cluster de y), a de menor x é profundidade e a de maior x
-    é largura — validado na página piloto. Se não vier exatamente 3, não arrisca
-    rótulo e devolve só a lista bruta pra revisão manual."""
-    if len(dims) != 3:
-        return {"_raw": [d["text"] for d in dims]} if dims else None
+    é largura — validado na página piloto. Se vierem só 2 (ex: sofás, que não
+    imprimem altura), assume que são o par profundidade/largura sem altura. Se
+    não vier exatamente 2 ou 3, não arrisca rótulo e devolve a lista bruta."""
+    if not dims:
+        return None
 
     by_y = sorted(dims, key=lambda d: d["bbox"][1])
-    # agrupa por proximidade de y (mesmo cluster = diferença < 30pt)
     clusters = []
     for d in by_y:
         if clusters and abs(d["bbox"][1] - clusters[-1][-1]["bbox"][1]) < 30:
@@ -125,12 +128,16 @@ def label_dimensions(dims):
         else:
             clusters.append([d])
 
-    if len(clusters) == 2 and len(clusters[0]) == 1 and len(clusters[1]) == 2:
+    if len(dims) == 3 and len(clusters) == 2 and len(clusters[0]) == 1 and len(clusters[1]) == 2:
         altura = clusters[0][0]["text"]
         par = sorted(clusters[1], key=lambda d: d["bbox"][0])
         return {"altura": altura, "profundidade": par[0]["text"], "largura": par[1]["text"]}
 
-    # não bateu o padrão esperado — devolve bruto
+    if len(dims) == 2 and len(clusters) == 1:
+        par = sorted(clusters[0], key=lambda d: d["bbox"][0])
+        return {"profundidade": par[0]["text"], "largura": par[1]["text"]}
+
+    # não bateu nenhum padrão esperado — devolve bruto
     return {"_raw": [d["text"] for d in dims]}
 
 
@@ -182,9 +189,9 @@ def process_category(slug: str, pdf_path: str, page_override=None):
     for start, end in page_ranges:
         for pdf_page in range(start, end + 1):
             page = doc[pdf_page - 1]
-            text = page.get_text()
-            if text.lower().count("ver na tabela") >= 2:
-                continue  # não é hero_single de verdade, pula (fica pro extract_table)
+            layout, _ = classify_page(page)
+            if layout != "hero_single":
+                continue  # multi_grid fica pro extract_grid.py, table_reference pro extract_table.py
 
             d = page.get_text("dict")
             spans = [
@@ -201,6 +208,10 @@ def process_category(slug: str, pdf_path: str, page_override=None):
             ambiente_label, categoria_label = extract_breadcrumb(spans)
             diferenciais = extract_diferenciais(spans)
             dimensoes, variantes = extract_dims_and_variantes(spans)
+            if dimensoes is None or "_raw" in dimensoes:
+                fallback = parse_dimensoes_fallback(page.get_text())
+                if fallback:
+                    dimensoes = fallback
             imagens = extract_images(page, exclude_xrefs)
 
             warnings = []

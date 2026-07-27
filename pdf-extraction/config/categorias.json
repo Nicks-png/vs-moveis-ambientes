@@ -22,7 +22,7 @@
     { "slug": "bases-conjugados", "nome": "Bases e Conjugados", "ambiente": "dormitorio", "pdf_pages": [[114, 116]], "layout_family": "table_reference" },
     { "slug": "cozinhas", "nome": "Cozinhas", "ambiente": "cozinha", "pdf_pages": [[117, 130]], "layout_family": null },
     { "slug": "kits", "nome": "Kits", "ambiente": "kits", "pdf_pages": [[131, 151]], "layout_family": null },
-    { "slug": "balcoes-pias", "nome": "Balcões e Pias", "ambiente": "cozinha", "pdf_pages": [[152, 157], [161, 162]], "layout_family": null },
+    { "slug": "balcoes-pias", "nome": "Balcões e Pias", "ambiente": "cozinha", "pdf_pages": [[152, 157], [160, 160], [161, 162]], "layout_family": null },
     { "slug": "fruteiras", "nome": "Fruteiras", "ambiente": "cozinha", "pdf_pages": [[158, 160]], "layout_family": null },
     { "slug": "mesas", "nome": "Mesas", "ambiente": "sala", "pdf_pages": [[163, 192]], "layout_family": null },
     { "slug": "aparadores-buffets", "nome": "Aparadores e Buffets", "ambiente": "sala", "pdf_pages": [[193, 202]], "layout_family": null },
