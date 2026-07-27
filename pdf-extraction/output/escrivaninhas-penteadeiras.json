@@ -88,7 +88,20 @@
       "01 gaveta e 1 espelho na parte superior",
       "Produzida em MDP e acabamento em pintura UV e verniz brilho de alta qualidade"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Penteadeira": {
+          "altura": "1,40m",
+          "largura": "0,33m",
+          "profundidade": "0,60m"
+        },
+        "Banqueta": {
+          "altura": "0,50m",
+          "largura": "0,34m",
+          "profundidade": "0,50m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Penteadeira: Branco",

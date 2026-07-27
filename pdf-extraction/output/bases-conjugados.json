@@ -1,0 +1,109 @@
+[
+  {
+    "source_pdf_page": 114,
+    "categoria_slug": "bases-conjugados",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Base Baú",
+    "diferenciais": [],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Casal - Bege",
+        "codigo": "63091",
+        "imagem": null
+      },
+      {
+        "nome": "Casal - Cinza",
+        "codigo": "63715",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro - Bege",
+        "codigo": "63088",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro - Cinza",
+        "codigo": "63714",
+        "imagem": null
+      },
+      {
+        "nome": "Casal - Marrom",
+        "codigo": "63093",
+        "imagem": null
+      },
+      {
+        "nome": "Casal - Preto",
+        "codigo": "63092",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro - Marrom",
+        "codigo": "63090",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro - Preto",
+        "codigo": "63089",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/bases-conjugados/p114_0_xref2167.png",
+      "images/bases-conjugados/p114_1_xref2161.png",
+      "images/bases-conjugados/p114_2_xref2163.png",
+      "images/bases-conjugados/p114_3_xref2165.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 115,
+    "categoria_slug": "bases-conjugados",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Conjugado Ortopédico",
+    "diferenciais": [],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Casal - 138x45 - Marrom",
+        "codigo": "63708",
+        "imagem": null
+      },
+      {
+        "nome": "Solteiro - 88x45 - Marrom",
+        "codigo": "63958",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/bases-conjugados/p115_0_xref2175.png",
+      "images/bases-conjugados/p115_1_xref2177.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 116,
+    "categoria_slug": "bases-conjugados",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "Casal e Solteiro",
+    "diferenciais": [],
+    "dimensoes": null,
+    "variantes": [],
+    "imagens": [
+      "images/bases-conjugados/p116_0_xref2191.png",
+      "images/bases-conjugados/p116_1_xref2193.png",
+      "images/bases-conjugados/p116_2_xref2195.png",
+      "images/bases-conjugados/p116_3_xref2187.png",
+      "images/bases-conjugados/p116_4_xref2189.png",
+      "images/bases-conjugados/p116_5_xref2197.png",
+      "images/bases-conjugados/p116_6_xref2199.png",
+      "images/bases-conjugados/p116_7_xref2185.png"
+    ],
+    "extraction_warnings": [
+      "sem códigos extraíveis do PDF — catálogo só diz \"ver na tabela\"; conferir tabela do fabricante e cadastrar variantes manualmente"
+    ]
+  }
+]

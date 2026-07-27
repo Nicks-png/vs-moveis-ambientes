@@ -1,5 +1,226 @@
 [
   {
+    "source_pdf_page": 206,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": "SALA",
+    "categoria_label": "RACK E PAINEL",
+    "nome": "ANDROS 1,80 E ESTONE 1,80",
+    "diferenciais": [
+      "Portas com acabamento em Rattan",
+      "Para 75'' polegadas",
+      "Pés em MDF"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,16m",
+        "1,80m",
+        "0,37m",
+        "0,58m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Painel 1,80 - Cedro",
+        "codigo": "64238",
+        "imagem": null
+      },
+      {
+        "nome": "Rack 1,80 - Offwhite/ Cedro",
+        "codigo": "63700",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p206_0_xref3437.png",
+      "images/homes-racks-paineis/p206_1_xref3441.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 206,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "CAYMAN 1,36 E ESTONE 1,35",
+    "diferenciais": [
+      "Rack - TV ate 55'",
+      "Tampo em MDF de 12 mm com borda laqueda;",
+      "Porta deslizante com acabamento em tela Rathan Sintético",
+      "e moldura,",
+      "Trilhos em ABS; Prateleleira;",
+      "Pés em MDF de 25 mm"
+    ],
+    "dimensoes": {
+      "_raw": [
+        "2,16m",
+        "0,37m",
+        "0,58m",
+        "1,36m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "Painel - Cedro",
+        "codigo": "64240",
+        "imagem": null
+      },
+      {
+        "nome": "Rack - Cedro",
+        "codigo": "64239",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p206_0_xref3435.png",
+      "images/homes-racks-paineis/p206_1_xref3445.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 207,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": "SALA",
+    "categoria_label": "PAINEL",
+    "nome": "NICHO DIOR 1,10 E PAINEL ESTONE 1,35 C/LED",
+    "diferenciais": [
+      "Nicho para Sala de Estar para TV até 55\".",
+      "Design Premium.",
+      "Possui 2 portas basculantes e puxadores em cava.",
+      "TV direto no painel - até 55\"",
+      "Ripado em MDF",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "2,16m",
+      "profundidade": "0,27m",
+      "largura": "1,35m"
+    },
+    "variantes": [
+      {
+        "nome": "Painel 1,35 - Cedro",
+        "codigo": "64240",
+        "imagem": null
+      },
+      {
+        "nome": "Nicho 1,10 - Offwhite",
+        "codigo": "64245",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p207_0_xref3455.png",
+      "images/homes-racks-paineis/p207_1_xref3459.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 207,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "NICHO DIOR 1,60 E PAINEL ESTONE 1,80 C/LED",
+    "diferenciais": [
+      "Nicho para Sala de Estar para TV até 75\".",
+      "Design Premium.",
+      "Possui 3 portas basculantes e puxadores em cava.",
+      "TV direto no painel - até 75\"",
+      "Ripado em MDF",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "2,16m",
+      "profundidade": "0,27m",
+      "largura": "1,80m"
+    },
+    "variantes": [
+      {
+        "nome": "Painel 1,80 - Cedro",
+        "codigo": "64238",
+        "imagem": null
+      },
+      {
+        "nome": "Nicho 1,60 - Offwhite",
+        "codigo": "64244",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p207_0_xref3453.png",
+      "images/homes-racks-paineis/p207_1_xref3463.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 208,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": "SALA",
+    "categoria_label": "PAINEL",
+    "nome": "NICHO DIOR SUSPENSO 2 PORTAS",
+    "diferenciais": [
+      "Nicho para Sala de Estar para TV até 55\".",
+      "Design Premium.",
+      "Possui 2 portas basculantes e puxadores em cava."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "0,26m",
+        "1,10m",
+        "0,14m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "1,10 - Offwhite",
+        "codigo": "64245",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p208_0_xref3479.png",
+      "images/homes-racks-paineis/p208_1_xref3487.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
+    "source_pdf_page": 208,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "NICHO DIOR SUSPENSO 3 PORTAS",
+    "diferenciais": [
+      "Nicho para Sala de Estar para TV até 55\".",
+      "Design Premium.",
+      "Possui 2 portas basculantes e puxadores em cava."
+    ],
+    "dimensoes": {
+      "_raw": [
+        "1,60m",
+        "0,14m",
+        "0,26m"
+      ]
+    },
+    "variantes": [
+      {
+        "nome": "1,60 - Offwhite",
+        "codigo": "64244",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p208_0_xref3477.png",
+      "images/homes-racks-paineis/p208_1_xref3483.png"
+    ],
+    "extraction_warnings": [
+      "dimensões não rotuladas automaticamente"
+    ]
+  },
+  {
     "source_pdf_page": 209,
     "categoria_slug": "homes-racks-paineis",
     "ambiente_label": "SALA",
@@ -23,7 +244,20 @@
       "Medidas bancada - A: 0,57m L: 2,01m P: 0,42m",
       "Medidas painel - A: 1,36m L: 2,00m P: 0,03m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Bancada": {
+          "altura": "0,57m",
+          "largura": "2,01m",
+          "profundidade": "0,42m"
+        },
+        "Painel": {
+          "altura": "1,36m",
+          "largura": "2,00m",
+          "profundidade": "0,03m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Painel - Cinamomo",
@@ -678,7 +912,20 @@
       "Pés inclusos",
       "Combo 2 em 1 Painel: A:0,85m L: 1,05m P:0,03m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Rack": {
+          "altura": "0,68m",
+          "largura": "1,06m",
+          "profundidade": "0,35m"
+        },
+        "Painel": {
+          "altura": "0,85m",
+          "largura": "1,05m",
+          "profundidade": "0,03m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Freijó/Preto",
@@ -763,6 +1010,68 @@
       "images/homes-racks-paineis/p230_0_xref3753.png",
       "images/homes-racks-paineis/p230_1_xref3751.png",
       "images/homes-racks-paineis/p230_2_xref3755.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 231,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": "SALA",
+    "categoria_label": "PAINEL HOME",
+    "nome": "Fox New 1.20",
+    "diferenciais": [
+      "Para TV até 43”",
+      "Prateleira em 25mm"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "profundidade": "0,22m",
+      "largura": "1,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Offwhite/Cedro",
+        "codigo": "62667",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p231_0_xref3767.png",
+      "images/homes-racks-paineis/p231_1_xref3763.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 231,
+    "categoria_slug": "homes-racks-paineis",
+    "ambiente_label": "SALA",
+    "categoria_label": "PAINEL HOME",
+    "nome": "Eros 1.20",
+    "diferenciais": [
+      "Para TV até 49”",
+      "Pintura UV",
+      "Amplo nicho"
+    ],
+    "dimensoes": {
+      "altura": "0,89m",
+      "profundidade": "0,28m",
+      "largura": "1,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "61687",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "61686",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/homes-racks-paineis/p231_0_xref3765.png",
+      "images/homes-racks-paineis/p231_1_xref3769.png"
     ],
     "extraction_warnings": []
   }

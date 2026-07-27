@@ -1,0 +1,139 @@
+[
+  {
+    "source_pdf_page": 158,
+    "categoria_slug": "fruteiras",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "FRUTEIRA",
+    "nome": "Diva New",
+    "diferenciais": [
+      "Puxadores cromados",
+      "Função Multiuso Cestos metálicos",
+      "Puxadores em ABS"
+    ],
+    "dimensoes": {
+      "altura": "0,89m",
+      "profundidade": "0,38m",
+      "largura": "1,04m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63207",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "30333",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/fruteiras/p158_0_xref2865.png",
+      "images/fruteiras/p158_1_xref2869.png",
+      "images/fruteiras/p158_2_xref2873.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 158,
+    "categoria_slug": "fruteiras",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "FRUTEIRA",
+    "nome": "Belize New",
+    "diferenciais": [
+      "Função Multiuso Cestos metálicos",
+      "Puxadores em ABS"
+    ],
+    "dimensoes": {
+      "altura": "0,89m",
+      "profundidade": "0,38m",
+      "largura": "0,67m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "31324",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63208",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/fruteiras/p158_0_xref2867.png",
+      "images/fruteiras/p158_1_xref2871.png",
+      "images/fruteiras/p158_2_xref2877.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 159,
+    "categoria_slug": "fruteiras",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "FRUTEIRA",
+    "nome": "Amanda New",
+    "diferenciais": [
+      "Cestos de metal",
+      "Pés inclusoss"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "profundidade": "0,38m",
+      "largura": "0,95m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63012",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62340",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/fruteiras/p159_0_xref2887.png",
+      "images/fruteiras/p159_1_xref2889.png",
+      "images/fruteiras/p159_2_xref2885.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 160,
+    "categoria_slug": "fruteiras",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "FRUTEIRA",
+    "nome": "Régia",
+    "diferenciais": [
+      "Cestos de metal",
+      "Pés inclusos"
+    ],
+    "dimensoes": {
+      "altura": "0,90m",
+      "profundidade": "0,39m",
+      "largura": "0,38m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62337",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63013",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/fruteiras/p160_0_xref2899.png",
+      "images/fruteiras/p160_1_xref2901.png",
+      "images/fruteiras/p160_2_xref2897.png"
+    ],
+    "extraction_warnings": []
+  }
+]

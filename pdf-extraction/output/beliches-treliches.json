@@ -126,7 +126,20 @@
       "Opções de montagem em duas camas",
       "**Cama auxiliar vendida separadamente"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Beliche": {
+          "altura": "1,62m",
+          "largura": "2,05m",
+          "profundidade": "1,00m"
+        },
+        "Auxiliar": {
+          "altura": "0,23m",
+          "largura": "1,89m",
+          "profundidade": "0,93m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Beliche: Branco",
@@ -169,7 +182,20 @@
       "Proteção antiquedas na cama superior",
       "** Cama auxiliar vendida separadamente"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Beliche": {
+          "altura": "1,50m",
+          "largura": "2,03m",
+          "profundidade": "0,97m"
+        },
+        "Auxiliar": {
+          "altura": "0,23m",
+          "largura": "1,89m",
+          "profundidade": "0,93m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Auxiliar: Branco",

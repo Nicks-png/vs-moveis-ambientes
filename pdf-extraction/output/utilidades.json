@@ -1,5 +1,62 @@
 [
   {
+    "source_pdf_page": 275,
+    "categoria_slug": "utilidades",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "TÁBUA DE PASSAR",
+    "nome": "Criativa",
+    "diferenciais": [
+      "Pés inclusoss",
+      "Com porta ferro"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "profundidade": "0,36m",
+      "largura": "1,18m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "30421",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/utilidades/p275_0_xref4435.png",
+      "images/utilidades/p275_1_xref4441.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 275,
+    "categoria_slug": "utilidades",
+    "ambiente_label": "SAPATEIRA",
+    "categoria_label": null,
+    "nome": "neon",
+    "diferenciais": [
+      "Madeira de pinus de reflorestamento",
+      "Tecido de corino",
+      "Pezinhos de PP"
+    ],
+    "dimensoes": {
+      "altura": "0,93m",
+      "profundidade": "0,30m",
+      "largura": "0,71m"
+    },
+    "variantes": [
+      {
+        "nome": "Tecido Neon",
+        "codigo": "64367",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/utilidades/p275_0_xref4437.png",
+      "images/utilidades/p275_1_xref4433.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
     "source_pdf_page": 279,
     "categoria_slug": "utilidades",
     "ambiente_label": null,
@@ -15,7 +72,11 @@
       "Medida Mesa: A: 0,71m L: 0,90m P: 0,90m",
       "Medida Poltrona: A: 0,82m L: 0,44m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,71m",
+      "largura": "0,90m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Poltrona - Preto",
@@ -48,7 +109,11 @@
       "Medida Mesa: A: 0,71m L: 0,90m P: 0,90m",
       "Medida Poltrona: A: 0,82m L: 0,44m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,71m",
+      "largura": "0,90m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Poltrona - Preto",

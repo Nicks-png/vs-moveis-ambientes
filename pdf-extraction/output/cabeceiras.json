@@ -116,7 +116,20 @@
       "Pés de madeira de Pinus",
       "Espuma de poliuretano"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Casal": {
+          "altura": "1,26m",
+          "largura": "1,40m",
+          "profundidade": "0,11m"
+        },
+        "Queen": {
+          "altura": "1,26m",
+          "largura": "1,60m",
+          "profundidade": "0,11m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Casal: Grafite",
@@ -205,7 +218,25 @@
       "Pés de madeira de Pinus",
       "Espuma de poliuretano"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Solteiro": {
+          "altura": "0,11m",
+          "largura": "0,90m",
+          "profundidade": "1,26m"
+        },
+        "Casal": {
+          "altura": "0,11m",
+          "largura": "1,40m",
+          "profundidade": "1,26m"
+        },
+        "Queen": {
+          "altura": "0,11m",
+          "largura": "1,60m",
+          "profundidade": "1,26m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Queen: Mascavo",

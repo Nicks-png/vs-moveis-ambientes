@@ -314,7 +314,11 @@
       "Estrutura em MDP 15 mm | Tampos dos balcões em MDP 25 mm",
       "Sobre geladeira com pistão à gás | Armário aéreo com portas de vidro fumê"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "2,14m",
+      "largura": "0,59m",
+      "profundidade": "0,46m"
+    },
     "variantes": [
       {
         "nome": "Armário Aéreo Com Vidro 1,20m-Cinamomo/Preto - 63461 -Cinamomo",
@@ -366,12 +370,9 @@
       "Acabamento em verniz alto brilho"
     ],
     "dimensoes": {
-      "_raw": [
-        "2,16m",
-        "2,16m",
-        "0,48m",
-        "4,00m"
-      ]
+      "altura": "2,16m",
+      "largura": "0,70m",
+      "profundidade": "0,48m"
     },
     "variantes": [
       {
@@ -415,9 +416,7 @@
       "images/cozinhas/p123_1_xref2308.png",
       "images/cozinhas/p123_2_xref2304.png"
     ],
-    "extraction_warnings": [
-      "dimensões não rotuladas automaticamente"
-    ]
+    "extraction_warnings": []
   },
   {
     "source_pdf_page": 124,
@@ -437,10 +436,9 @@
       "Tampo de 25mm opcional"
     ],
     "dimensoes": {
-      "_raw": [
-        "2,13m",
-        "3,32m"
-      ]
+      "altura": "0,64m",
+      "largura": "1,20m",
+      "profundidade": "0,32m"
     },
     "variantes": [
       {
@@ -478,9 +476,7 @@
       "images/cozinhas/p124_0_xref2319.png",
       "images/cozinhas/p124_1_xref2320.png"
     ],
-    "extraction_warnings": [
-      "dimensões não rotuladas automaticamente"
-    ]
+    "extraction_warnings": []
   },
   {
     "source_pdf_page": 125,
@@ -495,10 +491,9 @@
       "Corrediças telescópicas"
     ],
     "dimensoes": {
-      "_raw": [
-        "2,17m",
-        "2,70m"
-      ]
+      "altura": "2,17m",
+      "largura": "0,70m",
+      "profundidade": "0,50m"
     },
     "variantes": [
       {
@@ -516,9 +511,7 @@
       "images/cozinhas/p125_0_xref2328.png",
       "images/cozinhas/p125_1_xref2332.png"
     ],
-    "extraction_warnings": [
-      "dimensões não rotuladas automaticamente"
-    ]
+    "extraction_warnings": []
   },
   {
     "source_pdf_page": 126,
@@ -531,7 +524,25 @@
       "Corrediças metálicas",
       "Puxadores de PVC"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Geladeira": {
+          "altura": "0,30m",
+          "largura": "0,70m",
+          "profundidade": "0,29m"
+        },
+        "Duplo": {
+          "altura": "0,83m",
+          "largura": "1,20m",
+          "profundidade": "0,39m"
+        },
+        "Paneleiro": {
+          "altura": "1,96m",
+          "largura": "0,61m",
+          "profundidade": "0,39m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Compacta: Atacama/Offwhite",
@@ -576,12 +587,9 @@
       "Medida de balcão: A: 0,84m L: 1,20m P: 0,52m"
     ],
     "dimensoes": {
-      "_raw": [
-        "2,05m",
-        "2,40m",
-        "0,39m",
-        "0,53m"
-      ]
+      "altura": "0,84m",
+      "largura": "1,20m",
+      "profundidade": "0,52m"
     },
     "variantes": [
       {
@@ -599,9 +607,7 @@
       "images/cozinhas/p127_0_xref2354.png",
       "images/cozinhas/p127_1_xref2356.png"
     ],
-    "extraction_warnings": [
-      "dimensões não rotuladas automaticamente"
-    ]
+    "extraction_warnings": []
   },
   {
     "source_pdf_page": 128,
@@ -663,7 +669,11 @@
       "Amplo espaço interno",
       "Acabamento com portas embutidas"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "2,00m",
+      "largura": "2,50m",
+      "profundidade": "0,39m"
+    },
     "variantes": [
       {
         "nome": "Compacta 3 peças - Freijó/Soft",

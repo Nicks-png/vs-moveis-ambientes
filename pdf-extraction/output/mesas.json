@@ -10,7 +10,19 @@
       "Tampo BP encabeçado 3cm",
       "Cadeira com pintura Eletrostática, tinta em pó poliéster, 7/8', suportando 130KG"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,75m",
+          "profundidade": "1,60m"
+        },
+        "Cadeira": {
+          "altura": "0,88m",
+          "largura": "0,44m",
+          "profundidade": "0,51m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Base Ágata - Preto fosco",
@@ -45,7 +57,19 @@
       "Tampo BP encabeçado 3cm",
       "Cadeira com pintura Eletrostática, tinta em pó poliéster, 7/8', suportando 130KG"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,75m",
+          "profundidade": "1,20m"
+        },
+        "Cadeira": {
+          "altura": "0,88m",
+          "largura": "0,44m",
+          "profundidade": "0,51m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Base Ágata - Preto fosco",
@@ -81,7 +105,18 @@
       "Cadeira com pintura Eletrostática, tinta em pó poliéster, Tubo 7/8, ponteira 7/8 interna,",
       "suportando 130KG"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,77m"
+        },
+        "Cadeira": {
+          "altura": "0,88m",
+          "largura": "0,44m",
+          "profundidade": "0,51m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Base Ômega 90x90 - Preto",
@@ -116,7 +151,21 @@
       "Cadeira em MDP 35mm, pés MDF 18mm, espuma D26, suportando 90KG",
       "Pintura UV semi brilho, cadeira revestida em tecido linho"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Cadeira": {
+          "altura": "0,88m",
+          "largura": "0,39m",
+          "profundidade": "0,49m"
+        },
+        "Mesa": {
+          "altura": "0,78m"
+        },
+        "Diâmetro": {
+          "altura": "0,90m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Conjunto",
@@ -142,7 +191,20 @@
       "Cadeira em MDP 35mm, pés em MDF 18,25mm, espuma D26 no assento, suportando 90KG",
       "Pintura UV semi brilho, cadeira revestida em tecido linho"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Cadeira": {
+          "altura": "0,88m",
+          "largura": "0,39m",
+          "profundidade": "0,49m"
+        },
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "1,20m",
+          "profundidade": "0,80m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Conjunto",
@@ -168,7 +230,23 @@
       "Suporta até 40 kg distribuidos",
       "Cadeira suporta até 120kg"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,77m",
+          "largura": "0,68m"
+        },
+        "Comprimento": {
+          "altura": "1,08m",
+          "largura": "1,50m"
+        },
+        "Cadeira": {
+          "altura": "0,91m",
+          "largura": "0,39m",
+          "profundidade": "0,47m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Freijó/Offwhite",
@@ -201,7 +279,18 @@
       "Cadeira: produzida em 100% MDF 15/18 e 22mm, revestida de pintura UV",
       "PU esmalte, Suporta até 120kg."
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,78m"
+        },
+        "Cadeira": {
+          "altura": "0,91m",
+          "largura": "0,39m",
+          "profundidade": "0,47m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Freijó/Offwhite",
@@ -226,7 +315,20 @@
       "Cadeira: produzida em 100% MDF 15/18 e 22mm, revestida de pintura UV",
       "PU esmalte, Suporta até 120kg."
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "1,08m",
+          "profundidade": "0,68m"
+        },
+        "Cadeira": {
+          "altura": "0,91m",
+          "largura": "0,39m",
+          "profundidade": "0,47m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Freijó/Offwhite",
@@ -252,7 +354,20 @@
       "Cadeira com Pintura Eletrostática, tinta em pó poliéster, Tubo 1\", encosto aramado, ponteira 1\" interna, suportando",
       "100KG, tecido corino riscado branco"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,75m",
+          "largura": "0,75m",
+          "profundidade": "1,40m"
+        },
+        "Cadeira": {
+          "altura": "0,89m",
+          "largura": "0,36m",
+          "profundidade": "0,46m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Base Jasmin 1,40 - Prata",
@@ -288,7 +403,20 @@
       "Cadeira com Pintura Eletrostática, tinta em pó poliéster, Tubo 1\", encosto aramado, ponteira 1\" interna, suportando",
       "100KG, tecido corino riscado branco"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,75m",
+          "largura": "0,75m",
+          "profundidade": "1,20m"
+        },
+        "Cadeira": {
+          "altura": "0,89m",
+          "largura": "0,36m",
+          "profundidade": "0,46m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Base Jasmin 1,20 - Prata",
@@ -325,7 +453,22 @@
       "Material dos pés - MDF 25 mm",
       "Acabamento: Impressão Ultravioleta (UV) Suporta até 110kg."
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,80m",
+          "largura": "0,90m"
+        },
+        "Comprimento": {
+          "altura": "1,36m"
+        },
+        "Cadeira": {
+          "altura": "1,05m",
+          "largura": "0,42m",
+          "profundidade": "0,62m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Mesa: Cinamomo/Branco",
@@ -354,11 +497,25 @@
       "Mesa: Estrutura em MDP/MDF e seu tampo em MDF 27mm",
       "Suporta até 40 kg distribuidos",
       "Cadeira: produzida em 100% MDF 15/18 e 25mm",
-      "Revestida de pintura UV, nos pés traseiros vai com borda em PU esmalte, nas demais peças em",
-      "fita de borda em melamina, parafusos fixer próprios para cadeiras",
+      "Revestida de pintura UV, nos pés traseiros vai com borda em PU esmalte, nas demais peças em fita de borda em melamina, parafusos fixer próprios para cadeiras",
       "Suporta até 120kg."
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Cadeira": {
+          "altura": "0,93m",
+          "largura": "0,42m",
+          "profundidade": "0,61m"
+        },
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "0,90m"
+        },
+        "Comprimento": {
+          "altura": "1,36m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Mesa: Cinamomo/Offwhite",
@@ -390,7 +547,22 @@
       "Material dos pés - MDF 18 mm",
       "Acabamento: Impressão Ultravioleta (UV) Suporta até 110kg."
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "0,80m"
+        },
+        "Comprimento": {
+          "altura": "1,20m"
+        },
+        "Cadeira": {
+          "altura": "1,05m",
+          "largura": "0,42m",
+          "profundidade": "0,62m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Mesa: Cinamomo/Offwhite",
@@ -406,6 +578,72 @@
     "imagens": [
       "images/mesas/p175_0_xref3085.png",
       "images/mesas/p175_1_xref3087.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 176,
+    "categoria_slug": "mesas",
+    "ambiente_label": "SALA",
+    "categoria_label": "CADEIRA",
+    "nome": "Ambar 100%madeira",
+    "diferenciais": [
+      "Estrutura: Madeira",
+      "Revestimento: Verniz na madeira",
+      "Acabamento: Verniz na madeira e tecido",
+      "Espessura do pé – 25 mm",
+      "Material do pé – Eucalipto",
+      "Material do espaldar – Eucalipto",
+      "Peso máximo suportado: 110 Kg"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Assento": {
+          "altura": "0,43m",
+          "largura": "0,43m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Imbuia/Cinza veludo",
+        "codigo": "63824",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p176_0_xref3095.png",
+      "images/mesas/p176_1_xref3101.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 176,
+    "categoria_slug": "mesas",
+    "ambiente_label": "SALA",
+    "categoria_label": "CADEIRA",
+    "nome": "Trento",
+    "diferenciais": [
+      "Estrutura: MDF/ MDP",
+      "Revestimento: Tecido Linho",
+      "Acabamento: Impressão Ultravioleta (UV)",
+      "Material dos pés - MDF 18 mm",
+      "Peso máximo suportado: 110 Kg"
+    ],
+    "dimensoes": {
+      "profundidade": "0,43m",
+      "largura": "0,46m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo/Tecido neblina linho",
+        "codigo": "63825",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p176_0_xref3097.png",
+      "images/mesas/p176_1_xref3099.png"
     ],
     "extraction_warnings": []
   },
@@ -428,7 +666,11 @@
       "Tecido linho compose corino",
       "Medidas: A: 0,98m L: 0,58m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,70m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Montreal - Linho Compose",
@@ -465,7 +707,11 @@
       "Tecido linho ranzai Bege",
       "Medidas: A: 0,98m L: 0,44m P: 0,58m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,70m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Dubai - Linho Bege",
@@ -501,7 +747,11 @@
       "Tecido linho compose corino",
       "Medidas: A: 0,98m L: 0,58m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,80m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Montreal - Linho Compose",
@@ -537,7 +787,11 @@
       "Tecido linho ranzai Bege",
       "Medidas: A: 0,98m L: 0,44m P: 0,58m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,80m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Dubai Linho Bege",
@@ -573,7 +827,11 @@
       "Tecido linho ranzai Bege",
       "Medidas: A: 0,98m L: 0,44m P: 0,58m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,20m",
+      "profundidade": "0,90m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Dubai Linho Bege",
@@ -602,6 +860,50 @@
     "extraction_warnings": []
   },
   {
+    "source_pdf_page": 182,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "NEVADA 1,20 C/4 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa Nevada",
+      "MDF 15mm/18mm",
+      "Tampo copo mdf 25mm com vidro",
+      "Vidro serigrafado 4mm",
+      "medidas: a: 0,86m l: 1,20m p: 0,90m",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,20m",
+      "profundidade": "0,90m"
+    },
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa Nevada 1,20 - Cinamomo/Offwhite",
+        "codigo": "64340",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p182_0_xref3149.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças",
+      "só a 1ª peça do conjunto teve dimensão capturada — conferir a 2ª manualmente"
+    ]
+  },
+  {
     "source_pdf_page": 183,
     "categoria_slug": "mesas",
     "ambiente_label": null,
@@ -620,7 +922,11 @@
       "Tecido linho ranzai Bege",
       "Medidas: A: 0,98m L: 0,44m P: 0,58m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,00m",
+      "profundidade": "0,58m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Dubai Linho Bege",
@@ -657,7 +963,11 @@
       "Tecido linho compose corino",
       "Medidas: A: 0,98m L: 0,58m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,86m",
+      "largura": "1,00m",
+      "profundidade": "0,42m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Montreal - Linho Compose",
@@ -672,6 +982,88 @@
     ],
     "imagens": [
       "images/mesas/p184_0_xref3165.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 185,
+    "categoria_slug": "mesas",
+    "ambiente_label": "SALA",
+    "categoria_label": "SALA DE JANTAR",
+    "nome": "MESA BERLIM 1,20 C/4 CADEIRAS DUBAI",
+    "diferenciais": [
+      "Mesa Berlim",
+      "100% MDF",
+      "Tampo com vidro temperado 4 mm na cor Offwhite",
+      "Canto copo",
+      "Medidas: A: 0,80m L: 1,20m P: 0,80m",
+      "Cadeira Dubai",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho ranzai Bege",
+      "Medidas: A: 0,98m L: 0,44m P: 0,58m"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "largura": "1,20m",
+      "profundidade": "0,80m"
+    },
+    "variantes": [
+      {
+        "nome": "Cadeira Dubai - Linho Bege",
+        "codigo": "64342",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa 1,20 - Naturale/Offwhite",
+        "codigo": "64095",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p185_0_xref3175.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 185,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA BERLIM 1,20 C/4 CADEIRAS MONTREAL",
+    "diferenciais": [
+      "Mesa Berlim",
+      "100% MDF",
+      "Tampo com vidro temperado 4 mm na cor Offwhite",
+      "Canto copo",
+      "Medidas: A: 0,80m L: 1,20m P: 0,80m",
+      "Cadeira Montreal",
+      "Pés em MDF",
+      "Assento em espuma D23",
+      "Encosto em espuma D20",
+      "Tecido linho compose corino",
+      "Medidas: A: 0,98m L: 0,58m P: 0,42m"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "largura": "1,20m",
+      "profundidade": "0,80m"
+    },
+    "variantes": [
+      {
+        "nome": "Cadeira Montreal - Linho Compose",
+        "codigo": "64341",
+        "imagem": null
+      },
+      {
+        "nome": "Mesa 1,20 - Naturale/Offwhite",
+        "codigo": "64095",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p185_0_xref3173.png"
     ],
     "extraction_warnings": []
   },
@@ -694,7 +1086,11 @@
       "Tecido linho ranzai Bege",
       "Medidas: A: 0,98m L: 0,44m P: 0,58m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,80m",
+      "largura": "1,20m",
+      "profundidade": "0,80m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Dubai - Linho Bege",
@@ -731,7 +1127,11 @@
       "Tecido linho compose corino",
       "Medidas: A: 0,98m L: 0,58m P: 0,42m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,80m",
+      "largura": "1,20m",
+      "profundidade": "0,80m"
+    },
     "variantes": [
       {
         "nome": "Cadeira Montreal - Linho Compose",
@@ -748,5 +1148,257 @@
       "images/mesas/p187_0_xref3191.png"
     ],
     "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 188,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA SINTONIA 1,70 C/6 CADEIRAS TÉSSERA",
+    "diferenciais": [
+      "Pés em madeira maciça",
+      "Produto em MDF/MDP",
+      "Assento estofado em D-20 e encosto",
+      "em D-18",
+      "Espaldar em MDF no topo",
+      "Sapatas em PVC na base para maior",
+      "resistência",
+      "Sapatas reguláveis na base",
+      "Base com cantos arredondados",
+      "Base em X com encaixe funcional para",
+      "as cadeiras",
+      "Ideal para 04 cadeiras",
+      "Tampo MAX encabeçado em MDF"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "1,70m",
+          "profundidade": "0,80m"
+        },
+        "Cadeira": {
+          "altura": "0,97m",
+          "largura": "0,42m",
+          "profundidade": "0,56m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64133",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p188_0_xref3203.png",
+      "images/mesas/p188_1_xref3205.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças"
+    ]
+  },
+  {
+    "source_pdf_page": 189,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA SINTONIA 1,20 C/4 CADEIRAS TÉSERRA",
+    "diferenciais": [
+      "Pés em madeira maciça",
+      "Produto em MDF/MDP",
+      "Assento estofado em D-20 e encosto",
+      "em D-18",
+      "Espaldar em MDF no topo",
+      "Sapatas em PVC na base para maior",
+      "resistência",
+      "Sapatas reguláveis na base",
+      "Base com cantos arredondados",
+      "Base em X com encaixe funcional para",
+      "as cadeiras",
+      "Ideal para 04 cadeiras",
+      "Tampo MAX encabeçado em MDF"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,78m",
+          "largura": "1,20m",
+          "profundidade": "0,80m"
+        },
+        "Cadeira": {
+          "altura": "0,97m",
+          "largura": "0,42m",
+          "profundidade": "0,56m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64132",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p189_0_xref3213.png",
+      "images/mesas/p189_1_xref3215.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças"
+    ]
+  },
+  {
+    "source_pdf_page": 190,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA LAINI 1,60 C/6 CADEIRAS TÉSSERA",
+    "diferenciais": [
+      "Pés em madeira maciça",
+      "Produto em MDF/MDP",
+      "Assento estofado em D-20 e encosto",
+      "em D-18",
+      "Espaldar em MDF no topo",
+      "Sapatas em PVC na base para maior",
+      "resistência",
+      "Embalagem com 04 ou 06 cadeiras",
+      "Produto em MDF/MDP",
+      "Vidro temperado de 4mm",
+      "Sapatas deslizantes na base",
+      "Acabamento P.U. na borda",
+      "Design curvo",
+      "Tampo com bordas chanfradas e cantos",
+      "Base com cantos arredondados",
+      "arredondados",
+      "Tampo maciço em MDF de 25mm"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,76m",
+          "largura": "1,60m",
+          "profundidade": "0,80m"
+        },
+        "Cadeira": {
+          "altura": "0,97m",
+          "largura": "0,42m",
+          "profundidade": "0,56m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64130",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p190_0_xref3223.png",
+      "images/mesas/p190_1_xref3225.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças"
+    ]
+  },
+  {
+    "source_pdf_page": 191,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA ATHENAS 1,80 C/6 CADEIRAS ATHENAS",
+    "diferenciais": [
+      "Pés em madeira maciça",
+      "Produto em MDF/MDP",
+      "Assento estofado em D-20 e encosto",
+      "em D-18",
+      "Espaldar em MDF no topo",
+      "Sapatas em PVC na base para maior",
+      "resistência",
+      "Pés em MDF com largura de 100mm",
+      "Sapatas deslizantes na base",
+      "Tampo maciço em MDF de 25mm",
+      "Tampo com efeito flutuante",
+      "Estrutura com encaixe funcional para as cadeiras"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,80m",
+          "largura": "1,80m",
+          "profundidade": "0,90m"
+        },
+        "Cadeira": {
+          "altura": "1,01m",
+          "largura": "0,43m",
+          "profundidade": "0,55m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64136",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p191_0_xref3233.png",
+      "images/mesas/p191_1_xref3235.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças"
+    ]
+  },
+  {
+    "source_pdf_page": 192,
+    "categoria_slug": "mesas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "MESA ATHENAS 1,20 C/4 CADEIRAS ATHENAS",
+    "diferenciais": [
+      "Pés em madeira maciça",
+      "Produto em MDF/MDP",
+      "Assento estofado em D-20 e encosto",
+      "em D-18",
+      "Espaldar em MDF no topo",
+      "Sapatas em PVC na base para maior",
+      "resistência",
+      "Pés em MDF com largura de 100mm",
+      "Sapatas deslizantes na base",
+      "Tampo maciço em MDF de 25mm",
+      "Tampo com efeito flutuante",
+      "Estrutura com encaixe funcional para as cadeiras"
+    ],
+    "dimensoes": {
+      "por_componente": {
+        "Mesa": {
+          "altura": "0,80m",
+          "largura": "1,20m",
+          "profundidade": "0,80m"
+        },
+        "Cadeira": {
+          "altura": "1,01m",
+          "largura": "0,43m",
+          "profundidade": "0,55m"
+        }
+      }
+    },
+    "variantes": [
+      {
+        "nome": "Conjunto",
+        "codigo": "64135",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/mesas/p192_0_xref3243.png",
+      "images/mesas/p192_1_xref3245.png"
+    ],
+    "extraction_warnings": [
+      "produto tipo conjunto (mesa+cadeiras) — diferenciais combinam as 2 peças"
+    ]
   }
 ]

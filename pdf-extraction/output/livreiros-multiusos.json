@@ -86,6 +86,62 @@
     "extraction_warnings": []
   },
   {
+    "source_pdf_page": 262,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "MULTIUSO",
+    "nome": "NT 4040",
+    "diferenciais": [
+      "Puxadores em MDF",
+      "4 prateleiras internas",
+      "Nicho aberto espaçoso"
+    ],
+    "dimensoes": {
+      "altura": "1,79m",
+      "profundidade": "0,35m",
+      "largura": "0,93m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó",
+        "codigo": "64324",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p262_0_xref4236.png",
+      "images/livreiros-multiusos/p262_1_xref4234.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 262,
+    "categoria_slug": "livreiros-multiusos",
+    "ambiente_label": "UTILIDADES E DECORAÇÕES",
+    "categoria_label": "ARMÁRIO",
+    "nome": "Lavanderia NT 4015",
+    "diferenciais": [
+      "Porta vassouras",
+      "Puxadores em MDF"
+    ],
+    "dimensoes": {
+      "altura": "1,86m",
+      "profundidade": "0,40m",
+      "largura": "0,67m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "61696",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/livreiros-multiusos/p262_0_xref4238.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
     "source_pdf_page": 263,
     "categoria_slug": "livreiros-multiusos",
     "ambiente_label": "UTILIDADES E DECORAÇÕES",

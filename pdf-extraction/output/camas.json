@@ -47,7 +47,11 @@
       "Pés 1000 x 80 x 25mm.",
       "Medidas: A: 1,03m, L: 1,40m e P: 1,95m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "1,03m",
+      "largura": "1,40m",
+      "profundidade": "1,95m"
+    },
     "variantes": [
       {
         "nome": "Nature/Offwhite",
@@ -64,6 +68,80 @@
       "images/camas/p56_0_xref1296.png",
       "images/camas/p56_1_xref1298.png",
       "images/camas/p56_2_xref1302.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 57,
+    "categoria_slug": "camas",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CAMA",
+    "nome": "RUBI SOLTEIRO",
+    "diferenciais": [
+      "Ripas do estrado em mdf",
+      "Estrado reforçado",
+      "Design moderno",
+      "Cabeceira com detalhe em baixo relevo",
+      "Medidas: A: 1,03m, L: 1,03m e P: 2,01m"
+    ],
+    "dimensoes": {
+      "altura": "1,03m",
+      "largura": "1,03m",
+      "profundidade": "2,01m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo",
+        "codigo": "64329",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "64330",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/camas/p57_0_xref1312.png",
+      "images/camas/p57_1_xref1314.png",
+      "images/camas/p57_2_xref1318.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 57,
+    "categoria_slug": "camas",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "SOFIA solteiro",
+    "diferenciais": [
+      "Poduto 100% MDF",
+      "Acompanha 5º/6º pés",
+      "Acabamento UV fosco",
+      "Estrado reforçado",
+      "Peso suportado 90kg distribuídos sem impacto",
+      "Pés 1000 x 80 x 25mm.",
+      "Medidas: A: 1,03m, L: 94m e P: 1,95m"
+    ],
+    "dimensoes": {
+      "altura": "1,03m",
+      "profundidade": "1,95m"
+    },
+    "variantes": [
+      {
+        "nome": "Nature/Offwhite",
+        "codigo": "64005",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "64006",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/camas/p57_0_xref1322.png",
+      "images/camas/p57_1_xref1324.png"
     ],
     "extraction_warnings": []
   }

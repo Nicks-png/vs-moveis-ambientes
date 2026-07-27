@@ -6,7 +6,11 @@
     "categoria_label": "SOFANETE",
     "nome": "Esther",
     "diferenciais": [],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,90m",
+      "largura": "2,03m",
+      "profundidade": "0,95m"
+    },
     "variantes": [
       {
         "nome": "Bege/Marrom",
@@ -42,7 +46,25 @@
       "Suporta até 110kg por assento",
       "Madeira eucalipto de reflorestamento"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Sentado": {
+          "altura": "0,90m",
+          "largura": "1,86m",
+          "profundidade": "0,93m"
+        },
+        "Leitura": {
+          "altura": "0,80m",
+          "largura": "1,86m",
+          "profundidade": "1,03m"
+        },
+        "Descanso": {
+          "altura": "0,45m",
+          "largura": "1,86m",
+          "profundidade": "1,12m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Bege corino",
@@ -118,7 +140,25 @@
       "Possui bolso lateral",
       "Almofadas com fibra de silicone"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Sentado": {
+          "altura": "0,85m",
+          "largura": "1,40m",
+          "profundidade": "0,85m"
+        },
+        "Descanso": {
+          "altura": "0,40m",
+          "largura": "1,40m",
+          "profundidade": "1,80m"
+        },
+        "Baú": {
+          "altura": "0,23m",
+          "largura": "0,74m",
+          "profundidade": "0,48m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Cinza bouclé",
@@ -151,7 +191,20 @@
       "Percinta elástica",
       "2 estágios de abertura"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Sentado": {
+          "altura": "1,15m",
+          "largura": "0,90m",
+          "profundidade": "0,88m"
+        },
+        "Descanso": {
+          "altura": "0,95m",
+          "largura": "1,50m",
+          "profundidade": "0,88m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Marrom bouclé",

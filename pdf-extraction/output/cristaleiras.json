@@ -1,0 +1,165 @@
+[
+  {
+    "source_pdf_page": 203,
+    "categoria_slug": "cristaleiras",
+    "ambiente_label": "SALA",
+    "categoria_label": "CRISTALEIRA",
+    "nome": "MONDREAN 2 PORTAS C/LED",
+    "diferenciais": [
+      "Pés em cavalete e a porta em microripado",
+      "Iluminação LED",
+      "Impressão com secagem UV em linha"
+    ],
+    "dimensoes": {
+      "altura": "1,53m",
+      "profundidade": "0,90m",
+      "largura": "0,38m"
+    },
+    "variantes": [
+      {
+        "nome": "Sued/Freijó",
+        "codigo": "64114",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cristaleiras/p203_0_xref3385.png",
+      "images/cristaleiras/p203_1_xref3389.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 203,
+    "categoria_slug": "cristaleiras",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "DAMASCO 0,70 C/LED",
+    "diferenciais": [
+      "Portas de Vidro",
+      "LED incluso",
+      "Acabamento com moldura"
+    ],
+    "dimensoes": {
+      "altura": "2,28m",
+      "profundidade": "0,70m",
+      "largura": "0,52m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó",
+        "codigo": "64220",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cristaleiras/p203_0_xref3383.png",
+      "images/cristaleiras/p203_1_xref3393.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 204,
+    "categoria_slug": "cristaleiras",
+    "ambiente_label": "SALA",
+    "categoria_label": "CRISTALEIRA",
+    "nome": "VITRA 0531 0,70",
+    "diferenciais": [
+      "4 prateleiras",
+      "Portas de Vidro Reflecta Bronze",
+      "Dobradiças Slowmotionmotion",
+      "Corrediças telescópicas",
+      "Amplo gavetão"
+    ],
+    "dimensoes": {
+      "altura": "2,30m",
+      "profundidade": "0,70m",
+      "largura": "0,52m"
+    },
+    "variantes": [
+      {
+        "nome": "Mooca UV Fosco",
+        "codigo": "64204",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cristaleiras/p204_0_xref3403.png",
+      "images/cristaleiras/p204_1_xref3407.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 204,
+    "categoria_slug": "cristaleiras",
+    "ambiente_label": null,
+    "categoria_label": null,
+    "nome": "PARATY C/LED",
+    "diferenciais": [
+      "Possui travessa em MDF com frisos,",
+      "Perfil de led slim na lateral,",
+      "Portas de vidro pivotante,",
+      "Puxadores modelo cava(embutido na porta),",
+      "Pés em MDF",
+      "Pintura UV"
+    ],
+    "dimensoes": {
+      "altura": "1,80m",
+      "profundidade": "0,70m",
+      "largura": "0,38m"
+    },
+    "variantes": [
+      {
+        "nome": "Offwhite/Amêndoa",
+        "codigo": "64217",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cristaleiras/p204_0_xref3401.png",
+      "images/cristaleiras/p204_1_xref3411.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 205,
+    "categoria_slug": "cristaleiras",
+    "ambiente_label": "SALA",
+    "categoria_label": "CRISTALEIRA",
+    "nome": "LUMINA C/LED",
+    "diferenciais": [
+      "2 prateleiras de vidro 6mm com suportes cromados",
+      "Iluminação LED por trás das prateleiras,",
+      "Nicho interno com porta basculante",
+      "2 portas de vidro 6mm com sistema de fecho",
+      "magnético e puxadores pontuais",
+      "Gaveta com corrediças telescópicas e puxador em",
+      "alumínio na cor dourada",
+      "Pés em madeira maciça com design exclusivo e",
+      "acabamento envernizado",
+      "Estrutura em MDP e MDF de 25mm e 15mm"
+    ],
+    "dimensoes": {
+      "altura": "1,80m",
+      "profundidade": "0,42m",
+      "largura": "0,76m"
+    },
+    "variantes": [
+      {
+        "nome": "Cinamomo",
+        "codigo": "64281",
+        "imagem": null
+      },
+      {
+        "nome": "Offwhite/Cinamomo",
+        "codigo": "64280",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/cristaleiras/p205_0_xref3421.png",
+      "images/cristaleiras/p205_1_xref3423.png",
+      "images/cristaleiras/p205_2_xref3427.png"
+    ],
+    "extraction_warnings": []
+  }
+]

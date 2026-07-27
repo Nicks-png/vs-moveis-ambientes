@@ -519,6 +519,66 @@
     "extraction_warnings": []
   },
   {
+    "source_pdf_page": 112,
+    "categoria_slug": "colchoes",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "COLCHÃO",
+    "nome": "Baby Hiper D-18",
+    "diferenciais": [
+      "Tecido poliéster",
+      "Espuma D-18"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "70x130x10 - Branco bordado",
+        "codigo": "63579",
+        "imagem": null
+      },
+      {
+        "nome": "70x130x12 - Branco bordado",
+        "codigo": "63563",
+        "imagem": null
+      },
+      {
+        "nome": "70x150x12 - Branco bordado",
+        "codigo": "63564",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/colchoes/p112_0_xref2135.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 112,
+    "categoria_slug": "colchoes",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "COLCHÃO",
+    "nome": "D-28",
+    "diferenciais": [
+      "Tampo em tecido 100% poliéster bordado"
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "88x14 - Branco",
+        "codigo": "63770",
+        "imagem": null
+      },
+      {
+        "nome": "138x14 - Branco",
+        "codigo": "63771",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/colchoes/p112_0_xref2131.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
     "source_pdf_page": 113,
     "categoria_slug": "colchoes",
     "ambiente_label": "DORMITÓRIO",

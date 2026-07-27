@@ -1,5 +1,83 @@
 [
   {
+    "source_pdf_page": 152,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "P/Pia 1.20",
+    "diferenciais": [
+      "Pés inclusoss"
+    ],
+    "dimensoes": {
+      "altura": "0,80m",
+      "profundidade": "0,50m",
+      "largura": "1,20m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Grafite",
+        "codigo": "63007",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62332",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63228",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p152_0_xref2777.png",
+      "images/balcoes-pias/p152_1_xref2779.png",
+      "images/balcoes-pias/p152_2_xref2781.png",
+      "images/balcoes-pias/p152_3_xref2783.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 152,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "P/Pia 1.50",
+    "diferenciais": [
+      "Pés inclusoss"
+    ],
+    "dimensoes": {
+      "altura": "0,81m",
+      "profundidade": "0,50m",
+      "largura": "1,50m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Grafite",
+        "codigo": "63009",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62577",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Offwhite",
+        "codigo": "63229",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p152_0_xref2791.png",
+      "images/balcoes-pias/p152_1_xref2789.png",
+      "images/balcoes-pias/p152_2_xref2787.png",
+      "images/balcoes-pias/p152_3_xref2785.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
     "source_pdf_page": 153,
     "categoria_slug": "balcoes-pias",
     "ambiente_label": "COZINHA",
@@ -10,7 +88,20 @@
       "Abertura De 90°; MDP 15mm",
       "Puxador Astra 128 mm; 5 Kg"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Armário": {
+          "altura": "0,44m",
+          "largura": "1,20m",
+          "profundidade": "0,29m"
+        },
+        "Balcão": {
+          "altura": "0,81m",
+          "largura": "1,18m",
+          "profundidade": "0,51m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Aéreo: Noce/Off White",
@@ -192,6 +283,107 @@
       "images/balcoes-pias/p157_0_xref2853.png",
       "images/balcoes-pias/p157_1_xref2855.png",
       "images/balcoes-pias/p157_2_xref2857.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 160,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "Viena",
+    "diferenciais": [
+      "Pés inclusos"
+    ],
+    "dimensoes": {
+      "altura": "0,90m",
+      "profundidade": "0,39m",
+      "largura": "0,38m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63010",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62335",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p160_0_xref2903.png",
+      "images/balcoes-pias/p160_1_xref2905.png",
+      "images/balcoes-pias/p160_2_xref2907.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 161,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "NT 3070",
+    "diferenciais": [
+      "Puxadores em ABS",
+      "Pés inclusos"
+    ],
+    "dimensoes": {
+      "altura": "1,22m",
+      "profundidade": "0,42m",
+      "largura": "0,67m"
+    },
+    "variantes": [
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63206",
+        "imagem": null
+      },
+      {
+        "nome": "Branco",
+        "codigo": "62270",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p161_0_xref2915.png",
+      "images/balcoes-pias/p161_1_xref2917.png",
+      "images/balcoes-pias/p161_2_xref2919.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 161,
+    "categoria_slug": "balcoes-pias",
+    "ambiente_label": "COZINHA",
+    "categoria_label": "BALCÃO",
+    "nome": "NT 3075",
+    "diferenciais": [
+      "Puxadores em ABS",
+      "Cesto metalico",
+      "Pés inclusos"
+    ],
+    "dimensoes": {
+      "profundidade": "0,42m",
+      "largura": "0,67m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "62060",
+        "imagem": null
+      },
+      {
+        "nome": "Freijó/Branco",
+        "codigo": "63205",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/balcoes-pias/p161_0_xref2921.png",
+      "images/balcoes-pias/p161_1_xref2923.png",
+      "images/balcoes-pias/p161_2_xref2924.png"
     ],
     "extraction_warnings": []
   },

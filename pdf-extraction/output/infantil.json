@@ -18,7 +18,11 @@
       "Berço 100% MDF",
       "Puxadores exclusivos"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,99m",
+      "largura": "1,32m",
+      "profundidade": "0,76m"
+    },
     "variantes": [
       {
         "nome": "Berço - Branco",
@@ -71,7 +75,35 @@
       "Cômoda: 0,95m",
       "Cômoda: 0,43m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "por_componente": {
+        "Berço": {
+          "altura": "0,97m",
+          "largura": "0,77m",
+          "profundidade": "1,33m"
+        },
+        "Cama": {
+          "altura": "0,64m",
+          "largura": "0,76m",
+          "profundidade": "1,33m"
+        },
+        "Sofá": {
+          "altura": "0,97m",
+          "largura": "0,77m",
+          "profundidade": "1,33m"
+        },
+        "Roupa": {
+          "altura": "1,96m",
+          "largura": "0,94m",
+          "profundidade": "0,39m"
+        },
+        "Cômoda": {
+          "altura": "0,92m",
+          "largura": "0,95m",
+          "profundidade": "0,43m"
+        }
+      }
+    },
     "variantes": [
       {
         "nome": "Berço: Branco/Amadeirado",
@@ -111,6 +143,71 @@
     "extraction_warnings": []
   },
   {
+    "source_pdf_page": 90,
+    "categoria_slug": "infantil",
+    "ambiente_label": "DORMITÓRIO",
+    "categoria_label": "CAMA",
+    "nome": "ANGEL JUVENIL",
+    "diferenciais": [
+      "Produto 100% MDF",
+      "Acabamento UV fosco",
+      "Estrado em madeira dura",
+      "Pés em madeira",
+      "Ideal para colchão 1,50mx0,70m",
+      "Peso suportado 40kg distribuídos e sem impacto",
+      "Medidas: L: 0,90m e P: 1,60m"
+    ],
+    "dimensoes": {
+      "largura": "0,90m",
+      "profundidade": "1,60m"
+    },
+    "variantes": [
+      {
+        "nome": "Branco",
+        "codigo": "64001",
+        "imagem": null
+      },
+      {
+        "nome": "Menta",
+        "codigo": "64002",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/infantil/p90_0_xref1824.png",
+      "images/infantil/p90_1_xref1828.png",
+      "images/infantil/p90_2_xref1832.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
+    "source_pdf_page": 90,
+    "categoria_slug": "infantil",
+    "ambiente_label": "CAMA",
+    "categoria_label": null,
+    "nome": "FORMATO CARRO",
+    "diferenciais": [
+      "Produto 100% MDF",
+      "Acabamento UV brilhante",
+      "Estrado em madeira dura",
+      "Ideal para colchão 1,50m x 0,70m",
+      "Peso suportado 40kg distribuídos e sem impacto",
+      "Possui adesivos anti risco."
+    ],
+    "dimensoes": null,
+    "variantes": [
+      {
+        "nome": "Vermelho",
+        "codigo": "64000",
+        "imagem": null
+      }
+    ],
+    "imagens": [
+      "images/infantil/p90_0_xref1826.png"
+    ],
+    "extraction_warnings": []
+  },
+  {
     "source_pdf_page": 91,
     "categoria_slug": "infantil",
     "ambiente_label": "DORMITÓRIO",
@@ -124,7 +221,11 @@
       "Peso suportado 40kg distribuídos e sem impacto.",
       "Medidas: A: 0,90m, L: 0,79m e P: 1,53m"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "0,90m",
+      "largura": "0,79m",
+      "profundidade": "1,53m"
+    },
     "variantes": [
       {
         "nome": "Máquina",

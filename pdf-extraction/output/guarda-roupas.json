@@ -417,7 +417,11 @@
       "64181 - Módulo ponte 2 portas - Freijó;Offwhite - A:2,17m L: 2,10m P: 0,46m",
       "Mesas de cabiceira podem ser retirados para uso em cama maior"
     ],
-    "dimensoes": null,
+    "dimensoes": {
+      "altura": "2,17m",
+      "largura": "1,33m",
+      "profundidade": "0,46m"
+    },
     "variantes": [],
     "imagens": [
       "images/guarda-roupas/p14_0_xref354.png",
@@ -1112,8 +1116,7 @@
     "categoria_label": "GUARDA ROUPA",
     "nome": "CANNES 4 PORTAS",
     "diferenciais": [
-      "Pintura UV alto brilho nas cores Branco e",
-      "Offwhite. Fosco nas demais.",
+      "Pintura UV alto brilho nas cores Branco e Offwhite. Fosco nas demais.",
       "Puxadores em MDF",
       "Corrediças Telescópicas",
       "Estrutura em MDF",
