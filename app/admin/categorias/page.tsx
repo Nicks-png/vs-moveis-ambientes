@@ -1,36 +1,56 @@
+import Link from "next/link";
 import { createServerSupabaseClient } from "@/lib/supabase-server";
+import { Button } from "@/components/ui/button";
 import type { Ambiente, Categoria } from "@/lib/types";
 
 export default async function AdminCategoriasPage() {
   const supabase = await createServerSupabaseClient();
-  const [{ data: ambientes }, { data: categorias }] = await Promise.all([
+  const [{ data: ambientes }, { data: categorias }, { data: contagens }] = await Promise.all([
     supabase.from("ambientes").select("*").order("ordem"),
     supabase.from("categorias").select("*").order("ordem"),
+    supabase.from("produtos").select("categoria_id"),
   ]);
 
   const ambientesList = (ambientes ?? []) as Ambiente[];
   const categoriasList = (categorias ?? []) as Categoria[];
 
+  const contagemPorCategoria = (contagens ?? []).reduce<Record<string, number>>((acc, p) => {
+    acc[p.categoria_id] = (acc[p.categoria_id] ?? 0) + 1;
+    return acc;
+  }, {});
+
   return (
     <div>
-      <h1 className="mb-2 text-xl font-semibold">Ambientes e categorias</h1>
-      <p className="mb-6 text-sm text-muted-foreground">
-        Gerenciamento completo (criar/editar/reordenar) chega na próxima etapa — por enquanto,
-        esta é a lista atual cadastrada no banco.
-      </p>
+      <div className="mb-6 flex items-center justify-between">
+        <h1 className="text-xl font-semibold">Ambientes e categorias ({categoriasList.length})</h1>
+        <Button asChild>
+          <Link href="/admin/categorias/nova">Nova categoria</Link>
+        </Button>
+      </div>
 
       <div className="space-y-6">
         {ambientesList.map((ambiente) => (
           <div key={ambiente.id}>
             <h2 className="font-medium">{ambiente.nome}</h2>
-            <ul className="mt-2 flex flex-wrap gap-2">
+            <ul className="mt-2 divide-y rounded-md border">
               {categoriasList
                 .filter((c) => c.ambiente_id === ambiente.id)
                 .map((c) => (
-                  <li key={c.id} className="rounded-full border px-3 py-1 text-sm text-muted-foreground">
-                    {c.nome}
+                  <li key={c.id} className="flex items-center justify-between px-3 py-2 text-sm">
+                    <span>
+                      {c.nome}{" "}
+                      <span className="text-muted-foreground">
+                        ({contagemPorCategoria[c.id] ?? 0} produto{contagemPorCategoria[c.id] === 1 ? "" : "s"})
+                      </span>
+                    </span>
+                    <Link href={`/admin/categorias/${c.id}`} className="hover:underline">
+                      Editar
+                    </Link>
                   </li>
                 ))}
+              {categoriasList.filter((c) => c.ambiente_id === ambiente.id).length === 0 && (
+                <li className="px-3 py-2 text-sm text-muted-foreground">Nenhuma categoria neste ambiente.</li>
+              )}
             </ul>
           </div>
         ))}
