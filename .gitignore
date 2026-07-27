@@ -47,3 +47,6 @@ next-env.d.ts
 /pdf-extraction/output/inventory_contact_sheet.html
 /pdf-extraction/__pycache__/
 *.pyc
+
+.vercel
+.env*
